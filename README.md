@@ -57,7 +57,7 @@ This app provides a rich set of tools to support daily devotion, Bible reading, 
 - <i>Daily Mofon'aina</i>  
 - <i>Annual Mofon'aina program</i>
 - <i>Bible reading</i>
-- <i>FJKM Hymnbook (FFPM, Fihirana Fanampiny, Antema, Tsanta, Solfa)</i>
+- <i>Hymnbook (FFPM, Fihirana Fanampiny, Antema, Tsanta, Solfa)</i>
 - <i>AI-powered verse explanations</i> (experimental)  
 - <i>Available in three languages: Malagasy, French, English</i>
 - <i>and much more...</i>
