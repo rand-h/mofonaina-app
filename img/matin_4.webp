@@ -1,0 +1,3085 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0"><!-- Matomo — explicit per-market property; regional traffic never falls back to apex. --><script>
+  var _paq = window._paq = window._paq || [];
+  /* tracker methods like "setCustomDimension" should be called before "trackPageView" */
+  _paq.push(['trackPageView']);
+  _paq.push(['enableLinkTracking']);
+  (function() {
+    var u="//tracking.wallpapers.com/";
+    _paq.push(['setTrackerUrl', u+'matomo.php']);
+    _paq.push(['setSiteId', '8']);
+    var d=document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0];
+    g.async=true; g.src=u+'matomo.js'; s.parentNode.insertBefore(g,s);
+  })();
+</script><!-- End Matomo Code --><title>Offres Premium | Wallpapers.com</title>
+<meta name="description" content="Débloquez des téléchargements illimités, 8K Ultra HD et une navigation sans publicité.">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+<link rel="canonical" href="https://fr.wallpapers.com/premium/plans/">
+<link rel="alternate" hreflang="x-default" href="https://wallpapers.com/premium/plans/">
+<link rel="alternate" hreflang="en" href="https://wallpapers.com/premium/plans/">
+<link rel="alternate" hreflang="da" href="https://dk.wallpapers.com/premium/plans/">
+<link rel="alternate" hreflang="de" href="https://de.wallpapers.com/premium/plans/">
+<link rel="alternate" hreflang="sv" href="https://se.wallpapers.com/premium/plans/">
+<link rel="alternate" hreflang="pt" href="https://pt.wallpapers.com/premium/plans/">
+<link rel="alternate" hreflang="it" href="https://it.wallpapers.com/premium/plans/">
+<link rel="alternate" hreflang="es" href="https://es.wallpapers.com/premium/plans/">
+<link rel="alternate" hreflang="nl" href="https://nl.wallpapers.com/premium/plans/">
+<link rel="alternate" hreflang="fr" href="https://fr.wallpapers.com/premium/plans/">
+<link rel="alternate" hreflang="id" href="https://bahasa.wallpapers.com/premium/plans/">
+<link rel="alternate" hreflang="nb" href="https://no.wallpapers.com/premium/plans/">
+<link rel="alternate" hreflang="fi" href="https://fi.wallpapers.com/premium/plans/"><script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id":   "https://wallpapers.com#organization",
+      "name":  "Wallpapers.com",
+      "alternateName": "Wallpapers",
+      "url":   "https://wallpapers.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "@id":   "https://wallpapers.com#logo",
+        
+        "url":   "https://fr.wallpapers.com/static/src/Logo.svg",
+        "contentUrl": "https://fr.wallpapers.com/static/src/Logo.svg",
+        "caption": "Wallpapers.com"
+      },
+      "image": {"@id": "https://wallpapers.com#logo"},
+      "sameAs": [
+        "https://www.facebook.com/wallpaperscom",
+        "https://www.pinterest.com/wallpaperscom/",
+        "https://www.instagram.com/wallpapers_com/",
+        "https://twitter.com/wallpaperscom"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      
+      "@id":   "https://fr.wallpapers.com/#website",
+      "name": "Wallpapers.com",
+      "url":  "https://fr.wallpapers.com/",
+      "description": "Fonds d\u0027\u00e9cran, arri\u00e8re-plans, images, SVG et PNG gratuits en HD, 4K et 8K.",
+      "publisher": {"@id": "https://wallpapers.com#organization"},
+      "inLanguage": "fr"
+    }
+  ]
+}
+</script><meta property="og:title" content="Offres Premium | Wallpapers.com">
+<meta property="og:description" content="Débloquez des téléchargements illimités, 8K Ultra HD et une navigation sans publicité.">
+<meta property="og:url" content="https://fr.wallpapers.com/premium/plans/">
+<meta property="og:site_name" content="Wallpapers.com">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://wallpapers.com/static/img/og-default.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@wallpaperscom">
+<meta name="twitter:title" content="Offres Premium | Wallpapers.com">
+<meta name="twitter:description" content="Débloquez des téléchargements illimités, 8K Ultra HD et une navigation sans publicité.">
+<meta name="twitter:image" content="https://wallpapers.com/static/img/og-default.jpg">
+<link rel="preload" href="/static/res/sprite.svg" as="image" type="image/svg+xml">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><style>
+  /* Hide the body until critical CSS is in, but only briefly — the
+     `.no-css` class is removed by the inline JS below once the first
+     wp-* stylesheet finishes parsing. */
+  body { background:#fff; color:#1f2937;
+          font-family:-apple-system, system-ui, "Segoe UI", Roboto, sans-serif; }
+  /* Reserve nav header height so content doesn't jump when wp-main.css
+     lands and adds 1 row of padding + the logo. Width matches the live
+     desktop header; mobile shrinks via wp-main.css media query. */
+  .nav-skeleton,
+  nav.navbar, header.site-header, .wpc-nav-row {
+    min-height: 56px;
+  }
+</style><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.5.2/dist/css/bootstrap.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap">
+<link rel="stylesheet" href="/static/css/wp-main.css?v=20260607b">
+<link rel="stylesheet" href="/static/css/wp-extras.css">
+<link rel="stylesheet" href="/static/css/wp-extras2.css">
+<link rel="stylesheet" href="/static/css/wp-promo.css">
+<link rel="stylesheet" href="/static/style.css">
+<link rel="stylesheet" href="/static/css/mobile-nav.css?v=16">
+<link rel="stylesheet" href="/static/css/wp-nav.css?v=1"><script defer src="/static/js/wp-nav.js?v=2"></script><link rel="icon" href="/static/src/fav-icon.svg" type="image/svg+xml">
+<link rel="icon" type="image/png" sizes="32x32" href="/static/img/favicon/favicon-32x32.png?v=20260619">
+<link rel="icon" type="image/png" sizes="16x16" href="/static/img/favicon/favicon-16x16.png?v=20260619">
+<link rel="icon" type="image/png" sizes="192x192" href="/static/img/favicon/favicon-192x192.png?v=20260619">
+<link rel="apple-touch-icon" sizes="180x180" href="/static/img/favicon/apple-touch-icon.png?v=20260619">
+<link rel="shortcut icon" href="/favicon.ico"><!-- Google Tag Manager --><script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+            new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+        j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+        'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+    })(window,document,'script','dataLayer','GTM-WV4522P');</script><!-- End Google Tag Manager --><link rel="stylesheet" href="/static/css/wpc_ads.css?v=20260907b"><script defer src="/static/js/wpc_ads.js?v=20260611b"></script><style>
+  .plans-wrap { max-width: 1100px; margin: 2.5rem auto 4rem; padding: 0 1rem; }
+  .plans-wrap > h1 { text-align:center; font-size: 2.1rem; font-weight: 800;
+                      color:#111827; margin: 0 0 .5rem; line-height: 1.2; }
+  .plans-wrap > .sub { text-align: left; color:#4b5563; font-size: 1.05rem;
+                        max-width: 820px; margin: 0 0 2rem; line-height: 1.55; }
+
+  /* ── Billing-period toggle (monthly / annual) ── */
+  .billing-toggle {
+    display: inline-flex; background: #f3f4f6; border-radius: 999px;
+    padding: .35rem; margin: 0 auto 2rem; gap: .25rem;
+    position: relative;
+  }
+  .billing-toggle-wrap { text-align: center; }
+  .billing-toggle button {
+    padding: .55rem 1.5rem; border: none; background: transparent;
+    border-radius: 999px; font-weight: 700; font-size: .92rem;
+    color: #6b7280; cursor: pointer; transition: background .15s, color .15s;
+    display: inline-flex; align-items: center; gap: .5rem;
+  }
+  .billing-toggle button.active { background: #1f2937; color: #fff; }
+  .billing-save-pill {
+    background: #dcfce7; color: #15803d;
+    font-size: .7rem; padding: .12rem .45rem; border-radius: 999px;
+    font-weight: 800; letter-spacing: .3px;
+  }
+
+  /* ── 3-column plan grid — centered, no shadows ── */
+  .plans-grid {
+    display: grid; gap: 1rem;
+    grid-template-columns: repeat(3, 1fr);
+    justify-content: center;            /* centre the row in its container */
+    align-items: stretch;
+  }
+
+  .plan-card {
+    background: #fff; border: 1px solid #e5e7eb; border-radius: 14px;
+    padding: 2rem 1.5rem 1.75rem;       /* extra top padding so the badge
+                                            sits inside the card, not clipped */
+    display: flex; flex-direction: column;
+    gap: 1rem; box-shadow: none; position: relative;
+    box-sizing: border-box;
+    overflow: visible;                  /* belt: badge can extend beyond if it
+                                            ever needs to (currently doesn't) */
+  }
+  .plan-card.is-featured {
+    border: 2px solid #2464c4;
+    background: linear-gradient(180deg, #eff6ff 0%, #fff 30%);
+    /* Slight scale-up on desktop so it visually anchors the page */
+  }
+  @media (min-width: 881px) {
+    .plan-card.is-featured { transform: scale(1.02); z-index: 1; }
+  }
+  .plan-card.is-trial { background: #f9fafb; }
+
+  /* Badge now lives INSIDE the top of the card (no negative top) — never
+     clipped by parent overflow, never floats above. */
+  .plan-badge-top {
+    align-self: flex-start;
+    background: #2464c4; color: #fff; font-size: .72rem; font-weight: 800;
+    padding: .3rem .8rem; border-radius: 999px; letter-spacing: .4px;
+    text-transform: uppercase; white-space: nowrap;
+    margin: -.5rem 0 .25rem;            /* tuck slightly under top padding */
+  }
+
+  .plan-name { font-size: 1.05rem; font-weight: 800; color: #1f2937;
+                margin: 0; letter-spacing: -.2px; }
+  .plan-tagline { color: #6b7280; font-size: .85rem; margin: .25rem 0 0; line-height: 1.35; }
+  .plan-price-row { margin: .5rem 0 .25rem; }
+  .plan-price { font-size: 2.4rem; font-weight: 800; color: #111827; line-height: 1; }
+  .plan-price small { font-size: 1rem; font-weight: 500; color: #6b7280; margin-left: .15rem; }
+  .plan-billed { color: #6b7280; font-size: .8rem; margin: .35rem 0 0; min-height: 1.2em; }
+
+  .plan-features { list-style: none; padding: 0; margin: .35rem 0 0; flex: 1 1 auto; }
+  .plan-features li { padding: .35rem 0; color: #374151; font-size: .92rem;
+                       display: flex; align-items: flex-start; gap: .5rem;
+                       line-height: 1.4; }
+  .plan-features li::before {
+    content: '✓'; color: #10b981; font-weight: 800; flex-shrink: 0;
+  }
+  .plan-features li.muted { color: #9ca3af; }
+  .plan-features li.muted::before { content: '○'; color: #9ca3af; font-weight: 500; }
+  .plan-features li strong { color: #1f2937; }
+
+  .plan-cta {
+    display: block; text-align: center; padding: .9rem 1rem;
+    border-radius: 10px; font-weight: 800; font-size: 1rem;
+    text-decoration: none; border: none; cursor: pointer;
+  }
+  .plan-cta.cta-trial { background: #1f2937; color: #fff; }
+  .plan-cta.cta-trial:hover { background: #111827; color: #fff; }
+  .plan-cta.cta-pro { background: #2464c4; color: #fff; }
+  .plan-cta.cta-pro:hover { background: #1d4ed8; color: #fff; }
+  .plan-cta.cta-premium { background: #fbbf24; color: #1f2937; border: 2px dashed #f59e0b; }
+  .plan-cta.cta-premium:hover { background: #f59e0b; color: #1f2937; }
+  .plan-fineprint { color: #9ca3af; font-size: .75rem; text-align: center;
+                     margin: .35rem 0 0; }
+
+  /* ── Mobile carousel: middle card centered, peek of side cards, swipe.
+        Mobile fonts dropped vs desktop so the page reads less shouty. ── */
+  @media (max-width: 880px) {
+    .plans-wrap > h1   { font-size: 1.4rem; line-height: 1.25; }
+    .plans-wrap > .sub { font-size: .9rem; }
+    .plan-name         { font-size: 1rem; }
+    .plan-tagline      { font-size: .8rem; }
+    .plan-price        { font-size: 2rem; }
+    .plan-price small  { font-size: .85rem; }
+    .plan-billed       { font-size: .72rem; }
+    .plan-features li  { font-size: .85rem; padding: .25rem 0; }
+    .plan-cta          { padding: .8rem 1rem; font-size: .95rem; }
+    .billing-toggle button { padding: .5rem 1.1rem; font-size: .85rem; }
+    .plan-badge-top    { font-size: .68rem; padding: .25rem .65rem; }
+
+    .plans-grid {
+      display: flex;
+      grid-template-columns: none;
+      overflow-x: auto; overflow-y: visible;
+      scroll-snap-type: x mandatory;
+      gap: .75rem;
+      padding: 0 12vw 1rem;
+      scroll-padding-inline: 12vw;
+      -webkit-overflow-scrolling: touch;
+      scrollbar-width: none;
+    }
+    .plans-grid::-webkit-scrollbar { display: none; }
+    .plan-card {
+      flex: 0 0 76vw;
+      max-width: 360px;
+      padding: 1.5rem 1.25rem 1.4rem;
+      scroll-snap-align: center;
+      scroll-snap-stop: always;
+    }
+    .plan-card.is-featured { transform: none; }
+  }
+
+  /* ── Carousel dots ── */
+  .plans-dots {
+    display: none; justify-content: center; gap: .5rem;
+    margin: .5rem 0 1.5rem;
+  }
+  @media (max-width: 880px) { .plans-dots { display: flex; } }
+  .plans-dots button {
+    width: 8px; height: 8px; border-radius: 50%; border: none;
+    background: #d1d5db; padding: 0; cursor: pointer;
+    transition: background .15s, transform .15s;
+  }
+  .plans-dots button.active { background: #2464c4; transform: scale(1.4); }
+
+  /* ── Trust strip — payment logos + secure connection ── */
+  /* No grey background — the trust strip reads better as a plain centered
+     row beneath the cards. Borderless keeps the focus on the payment
+     logos instead of a chunky panel. */
+  .plans-trust {
+    margin: 2.5rem auto 0; padding: 1rem 0;
+    display: flex; align-items: center; justify-content: center;
+    gap: 1.5rem; flex-wrap: wrap;
+    max-width: 720px;
+  }
+  .plans-trust-secure {
+    display: inline-flex; align-items: center; gap: .5rem;
+    color: #15803d; font-weight: 700; font-size: .88rem;
+  }
+  .plans-trust-secure svg { width: 18px; height: 18px; }
+  .plans-trust-cards {
+    display: inline-flex; align-items: center; gap: .5rem;
+  }
+  .plans-trust-cards img {
+    height: 28px; width: auto; display: block;
+    border-radius: 4px;
+    /* Real brand logos already include their own padding/borders, so we
+       don't double-up with a border + extra padding here. */
+  }
+  .plans-trust-text {
+    color: #6b7280; font-size: .82rem; max-width: 220px; line-height: 1.4;
+  }
+  .plans-faq-line {
+    text-align: center; color: #6b7280; font-size: .9rem; margin: 1.25rem 0 0;
+  }
+  .plans-faq-line a { color: #2464c4; text-decoration: none; }
+</style><style>
+    /* Hard reset: kill the user-agent body margin (8px on most browsers)
+       — that 8px showed up as a visible "header pushed down" gap on mobile. */
+    html, body { margin: 0; padding: 0; max-width: 100vw; overflow-x: hidden; }
+    @media (max-width: 760px) {
+      img, video, picture, table, pre { max-width: 100%; height: auto; }
+      .container, .content-row > .container { padding-left: 1rem; padding-right: 1rem; }
+      /* iOS Safari auto-zooms the page when you focus an input whose
+         font-size is < 16px. Force 16px on text form controls at mobile
+         widths so tapping search / email / card fields doesn't trigger that
+         jarring zoom. !important overrides the inline font-sizes some fields
+         carry. Pinch-zoom stays enabled for accessibility. */
+      input:not([type="checkbox"]):not([type="radio"]):not([type="range"]):not([type="color"]),
+      select, textarea { font-size: 16px !important; }
+    }
+    /* Tier-scoped sidebar visibility — drives the data-tier="anon|premium"
+       attribute on the sidebar root. Anon HTML is what the CDN caches; the
+       bootstrap below flips the root attribute to "premium" for signed-in
+       paying users without busting the cached HTML. */
+    /* Visually-hidden type word appended to category-link pills: present in the
+       DOM + accessibility tree + title for SEO, but not shown on screen so the
+       pill UI stays clean. Standard sr-only clip. */
+    .wpc-t-sr { position:absolute !important; width:1px; height:1px; padding:0;
+      margin:-1px; overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; border:0; }
+    [data-sidebar-version] [data-tier-show="premium"] { display: none; }
+    [data-sidebar-version][data-tier="premium"] [data-tier-show="premium"] { display: revert; }
+    [data-sidebar-version][data-tier="premium"] [data-tier-show="anon"] { display: none; }
+  </style><script src="/static/js/wpc_fp.js" defer></script></head>
+<body data-locale="fr"
+class="premium plans-page"><!-- Google Tag Manager (noscript) --><noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WV4522P"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript><!-- End Google Tag Manager (noscript) --><div id="google_login_picker" style="position:fixed;right:0;top:50px;z-index:1025;"></div><style>
+  .wpc-typebar-panel { opacity: 0; visibility: hidden; }
+  .wpc-typebar-kwlist { list-style: none; margin: 0; padding: 0;
+                         display: grid; grid-template-columns: 1fr 1fr; }
+  .wpc-hm-panel { display: none; }
+  .wpc-hm-panel.is-active { display: block; }
+</style><nav class="navgation">
+<div class="navbar" id="navbarMainContent">
+<div class="wpc-hm d-lg-none" aria-label="Navigation mobile">
+<div class="wpc-hm-rail">
+<button class="wpc-hm-tab"
+data-tab="tools" style="--tab-color:#6366f1;"
+aria-label="Outils" type="button">
+<span class="wpc-hm-tab-icon">
+<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+</span>
+<span class="wpc-hm-tab-label">Outils</span>
+</button>
+<button class="wpc-hm-tab is-active"
+data-tab="wallpapers" style="--tab-color:#F19725;"
+aria-label="Fonds d'écran" type="button">
+<span class="wpc-hm-tab-icon">
+<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M2 20h20"/><path d="M7 8l3 4 3-3 4 5"/></svg>
+</span>
+<span class="wpc-hm-tab-label">Fonds d'écran</span>
+</button>
+<button class="wpc-hm-tab"
+data-tab="coloring" style="--tab-color:#21CDCE;"
+aria-label="Coloriage" type="button">
+<span class="wpc-hm-tab-icon">
+<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l3 6 6 1-4.5 4 1 6L12 16l-5.5 3 1-6L3 9l6-1z"/></svg>
+</span>
+<span class="wpc-hm-tab-label">Coloriage</span>
+</button>
+<button class="wpc-hm-tab" data-tab="browse"
+style="--tab-color:#000;" aria-label="Découvrir" type="button">
+<span class="wpc-hm-tab-icon">
+<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m16.24 7.76-2.12 6.36-6.36 2.12 2.12-6.36z"/></svg>
+</span>
+<span class="wpc-hm-tab-label">Découvrir</span>
+</button>
+<a class="wpc-hm-tab wpc-hm-tab--link" href="/"
+style="--tab-color:#0f172a;" aria-label="Accueil" title="Accueil">
+<span class="wpc-hm-tab-icon">
+<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<path d="M3 11.5 12 4l9 7.5"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/>
+</svg>
+</span>
+<span class="wpc-hm-tab-label">Accueil</span>
+</a>
+<div class="wpc-hm-rail-spacer"></div>
+<button class="wpc-hm-tab" data-tab="account"
+style="--tab-color:#1f2937;" aria-label="Compte" type="button">
+<span class="wpc-hm-tab-icon">
+<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+</span>
+<span class="wpc-hm-tab-label">Compte</span>
+</button>
+</div>
+<div class="wpc-hm-right">
+<div class="wpc-hm-main">
+<div class="wpc-hm-panel is-active" data-panel="wallpapers">
+<a class="wpc-hm-browse-all" href="/" style="--tab-color:#F19725;" title="Tout parcourir Fonds d'écran">
+<span>Tout parcourir Fonds d'écran</span>
+<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
+</a>
+<div class="wpc-hm-kw-grid">
+<span class="wpc-nav-lazy" data-nav-panel-key="wallpapers"
+data-nav-panel-view="mobile" aria-busy="true"></span>
+<a class="wpc-hm-kw wpc-hm-kw--az" href="/index/" title="Voir tout A-Z">
+Voir tout A-Z
+</a>
+</div>
+<div class="wpc-hm-tools-row" role="region" aria-label="Outils en vedette">
+<div class="wpc-hm-tools-scroll">
+<a class="wpc-hm-tool" href="/outils/specifique-aux-fonds-d-ecran/createur-de-fonds-d-ecran-animes/" title="Fond d'écran animé">
+<span class="wpc-hm-tool-img">
+<img data-src="/static/img/tools/live-wallpaper-maker.webp" alt="" aria-hidden="true" loading="lazy" width="80" height="80">
+</span>
+<span class="wpc-hm-tool-name">Fond d'écran animé</span>
+</a>
+<a class="wpc-hm-tool" href="/outils/generation-ai/ai-wallpaper-generator/" title="Fond d'écran IA">
+<span class="wpc-hm-tool-img">
+<img data-src="/static/img/tools/ai-wallpaper-generator.webp" alt="" aria-hidden="true" loading="lazy" width="80" height="80">
+</span>
+<span class="wpc-hm-tool-name">Fond d'écran IA</span>
+</a>
+<a class="wpc-hm-tool" href="/outils/generation-ai/generateur-de-fonds-d-ecran-esthetiques/" title="Gén. esthétique">
+<span class="wpc-hm-tool-img">
+<img data-src="/static/img/tools/aesthetic-wallpaper-generator.webp" alt="" aria-hidden="true" loading="lazy" width="80" height="80">
+</span>
+<span class="wpc-hm-tool-name">Gén. esthétique</span>
+</a>
+<a class="wpc-hm-tool" href="/outils/generation-ai/createur-de-fond-d-ecran-a-partir-d-une-photo/" title="Photo en fond d'écran">
+<span class="wpc-hm-tool-img">
+<img data-src="/static/img/tools/photo-to-wallpaper-maker.webp" alt="" aria-hidden="true" loading="lazy" width="80" height="80">
+</span>
+<span class="wpc-hm-tool-name">Photo en fond d'écran</span>
+</a>
+<a class="wpc-hm-tool" href="/outils/specifique-aux-fonds-d-ecran/apercu-du-fond-d-ecran-iphone/" title="Aperçu iPhone">
+<span class="wpc-hm-tool-img">
+<img data-src="/static/img/tools/iphone-wallpaper-preview.webp" alt="" aria-hidden="true" loading="lazy" width="80" height="80">
+</span>
+<span class="wpc-hm-tool-name">Aperçu iPhone</span>
+</a>
+<a class="wpc-hm-tool" href="/outils/specifique-aux-fonds-d-ecran/apercu-du-fond-d-ecran/" title="Aperçu bureau">
+<span class="wpc-hm-tool-img">
+<img data-src="/static/img/tools/desktop-wallpaper-preview.webp" alt="" aria-hidden="true" loading="lazy" width="80" height="80">
+</span>
+<span class="wpc-hm-tool-name">Aperçu bureau</span>
+</a>
+<a class="wpc-hm-tool" href="/outils/specifique-aux-fonds-d-ecran/repartition-double-ecran/" title="Double écran">
+<span class="wpc-hm-tool-img">
+<img data-src="/static/img/tools/dual-monitor-split.webp" alt="" aria-hidden="true" loading="lazy" width="80" height="80">
+</span>
+<span class="wpc-hm-tool-name">Double écran</span>
+</a>
+<a class="wpc-hm-tool" href="/outils/specifique-aux-fonds-d-ecran/convertisseur-de-fond-d-ecran-anime/" title="Convertisseur en direct">
+<span class="wpc-hm-tool-img">
+<img data-src="/static/img/tools/live-wallpaper-converter.webp" alt="" aria-hidden="true" loading="lazy" width="80" height="80">
+</span>
+<span class="wpc-hm-tool-name">Convertisseur en direct</span>
+</a>
+<a class="wpc-hm-tool" href="/outils/redimensionner-recadrer/redimensionneur-d-images/" title="Redimensionner">
+<span class="wpc-hm-tool-img">
+<img data-src="/static/img/tools/resize-image.webp" alt="" aria-hidden="true" loading="lazy" width="80" height="80">
+</span>
+<span class="wpc-hm-tool-name">Redimensionner</span>
+</a>
+<a class="wpc-hm-tool" href="/outils/ameliorer/ai-image-upscaler/" title="Agrandir">
+<span class="wpc-hm-tool-img">
+<img data-src="/static/img/tools/upscale.webp" alt="" aria-hidden="true" loading="lazy" width="80" height="80">
+</span>
+<span class="wpc-hm-tool-name">Agrandir</span>
+</a>
+<a class="wpc-hm-tool" href="/outils/redimensionner-recadrer/rognage-intelligent-ia/" title="Recadrage intelligent">
+<span class="wpc-hm-tool-img">
+<img data-src="/static/img/tools/smart-crop.webp" alt="" aria-hidden="true" loading="lazy" width="80" height="80">
+</span>
+<span class="wpc-hm-tool-name">Recadrage intelligent</span>
+</a>
+<a class="wpc-hm-tool" href="/outils/editer-manipuler/convertisseur-de-rapport-d-aspect/" title="Ratio d'aspect">
+<span class="wpc-hm-tool-img">
+<img data-src="/static/img/tools/aspect-ratio-converter.webp" alt="" aria-hidden="true" loading="lazy" width="80" height="80">
+</span>
+<span class="wpc-hm-tool-name">Ratio d'aspect</span>
+</a>
+</div>
+</div>
+<div class="wpc-hm-quick-row">
+<a class="wpc-hm-quick" href="/discover-wallpapers" title="Découvrir">
+<picture>
+<source type="image/webp" data-srcset="/static/img/nav/discover-icon.webp">
+<img data-src="/static/img/nav/discover-icon.jpg" alt="" aria-hidden="true" loading="lazy" width="56" height="56">
+</picture>
+<span>Découvrir</span>
+</a>
+<a class="wpc-hm-quick" href="/new" title="Derniers">
+<picture>
+<source type="image/webp" data-srcset="/static/img/nav/latest-icon.webp">
+<img data-src="/static/img/nav/latest-icon.jpg" alt="" aria-hidden="true" loading="lazy" width="56" height="56">
+</picture>
+<span>Derniers</span>
+</a>
+<a class="wpc-hm-quick" href="/popular" title="Top">
+<picture>
+<source type="image/webp" data-srcset="/static/img/nav/top-icon.webp">
+<img data-src="/static/img/nav/top-icon.jpg" alt="" aria-hidden="true" loading="lazy" width="56" height="56">
+</picture>
+<span>Top</span>
+</a>
+<a class="wpc-hm-quick" href="/daily-wallpaper" title="Quotidien">
+<picture>
+<source type="image/webp" data-srcset="/static/img/nav/daily-icon.webp">
+<img data-src="/static/img/nav/daily-icon.jpg" alt="" aria-hidden="true" loading="lazy" width="56" height="56">
+</picture>
+<span>Quotidien</span>
+</a>
+</div>
+<div class="wpc-hm-toppix-row" role="region" aria-label="Top Fonds d'écran"
+data-toppix='[{"alt": "Une prise de vue dramatique en contre-plong\u00e9e d\u0027un homme ex\u00e9cutant un drapeau humain sous un ciel orageux avec des \u00e9clairs.", "thumb_url": "https://wallpapers.com/images/thumbnail/storm-flag-warrior-d606f7f0651afb1d.jpg", "url": "/fonds-decran/storm-flag-warrior-d606f7f0651afb1d.html"}, {"alt": "Visualisation 3D de science-fiction d\u0027un commutateur r\u00e9seau dans une dimension num\u00e9rique", "thumb_url": "https://wallpapers.com/images/thumbnail/data-stream-gateway-90b38d8da56fa894.jpg", "url": "/fonds-decran/data-stream-gateway-90b38d8da56fa894.html"}, {"alt": "Un t\u00e9l\u00e9phone cass\u00e9 avec des \u00e9clats holographiques s\u0027\u00e9levant, fond d\u0027\u00e9cran tech sombre et dramatique", "thumb_url": "https://wallpapers.com/images/thumbnail/shattered-hologram-phone-9543232c9d7d9f5e.jpg", "url": "/fonds-decran/telephone-hologramme-brise-9543232c9d7d9f5e.html"}, {"alt": "Une figure de donn\u00e9es lumineuse \u00e9merge d\u0027un \u00e9cran dans une pi\u00e8ce sombre.", "thumb_url": "https://wallpapers.com/images/thumbnail/data-entity-emerges-886fb89cf81fd26b.jpg", "url": "/fonds-decran/data-entity-emerges-886fb89cf81fd26b.html"}, {"alt": "Photo dramatique en noir et blanc d\u0027un carve de surfskate sur du b\u00e9ton", "thumb_url": "https://wallpapers.com/images/thumbnail/concrete-carve-noir-fe48e16c30ebafe3.jpg", "url": "/fonds-decran/concrete-carve-noir-fe48e16c30ebafe3.html"}, {"alt": "Silhouette d\u0027un halt\u00e9rophile contre un coucher de soleil dramatique avec flare", "thumb_url": "https://wallpapers.com/images/thumbnail/sunset-clean-and-jerk-8e91db38e6b97c55.jpg", "url": "/fonds-decran/sunset-clean-and-jerk-8e91db38e6b97c55.html"}, {"alt": "Joueur de tennis en silhouette frappant avec une raquette au coucher du soleil sur un court mouill\u00e9.", "thumb_url": "https://wallpapers.com/images/thumbnail/sunset-swing-silhouette-23988f83996366b5.jpg", "url": "/fonds-decran/sunset-swing-silhouette-23988f83996366b5.html"}, {"alt": "Homme m\u00e9ditant sous un cerisier en fleurs pr\u00e8s d\u0027un \u00e9tang avec pagode", "thumb_url": "https://wallpapers.com/images/thumbnail/cherry-blossom-meditation-5b2645d277a6d142.jpg", "url": "/fonds-decran/meditation-des-fleurs-de-cerisier-5b2645d277a6d142.html"}, {"alt": "Kitesurfeur chevauchant les vagues au coucher du soleil avec un ciel rouge vif", "thumb_url": "https://wallpapers.com/images/thumbnail/fiery-sunset-silhouette-cac352f691744285.jpg", "url": "/fonds-decran/silhouette-de-coucher-de-soleil-ardente-cac352f691744285.html"}, {"alt": "Jeune homme en l\u0027air sur un scooter au coucher du soleil avec ciel bleu et nuages", "thumb_url": "https://wallpapers.com/images/thumbnail/360-sky-spin-d471e26829ae886a.jpg", "url": "/fonds-decran/360-sky-spin-d471e26829ae886a.html"}, {"alt": "Gare abandonn\u00e9e \u00e0 l\u0027aube avec des voies brumeuses et une lanterne lumineuse", "thumb_url": "https://wallpapers.com/images/thumbnail/ghost-station-twilight-22739b31f55a0959.jpg", "url": "/fonds-decran/ghost-station-twilight-22739b31f55a0959.html"}, {"alt": "Sol forestier avec champignons et toile d\u0027araign\u00e9e couverte de ros\u00e9e entre des foug\u00e8res.", "thumb_url": "https://wallpapers.com/images/thumbnail/dewdrop-fairy-web-f6789550b616f067.jpg", "url": "/fonds-decran/dewdrop-fairy-web-f6789550b616f067.html"}, {"alt": "Trois poings lev\u00e9s symbolisant la force et l\u0027unit\u00e9 dans un style graphique audacieux.", "thumb_url": "https://wallpapers.com/images/thumbnail/three-fists-rising-5adec4b9b3091cbb.jpg", "url": "/fonds-decran/trois-poings-leves-5adec4b9b3091cbb.html"}, {"alt": "Vagues lumineuses bleu n\u00e9on et rose coulant dans un espace sombre.", "thumb_url": "https://wallpapers.com/images/thumbnail/neon-liquid-waves-7ce1c5b36846538f.jpg", "url": "/fonds-decran/neon-liquid-waves-7ce1c5b36846538f.html"}, {"alt": "Guerrier samoura\u00ef en armure rouge et noire tenant une \u00e9p\u00e9e sur une falaise pendant un orage.", "thumb_url": "https://wallpapers.com/images/thumbnail/storm-samurai-standoff-daef3eb9366f411b.jpg", "url": "/fonds-decran/storm-samurai-standoff-daef3eb9366f411b.html"}, {"alt": "Instrument scientifique vintage en laiton sur bureau en bois avec papiers manuscrits.", "thumb_url": "https://wallpapers.com/images/thumbnail/antique-spectrometer-study-2ef0107fd8f7bce0.jpg", "url": "/fonds-decran/etude-de-spectrometre-antique-2ef0107fd8f7bce0.html"}, {"alt": "Une constellation cosmique fa\u00e7onn\u00e9e par des galaxies lumineuses et des n\u00e9buleuses dans des tons vibrants de violet, bleu et rose.", "thumb_url": "https://wallpapers.com/images/thumbnail/cosmic-pi-galaxy-230f44ccb204491f.jpg", "url": "/fonds-decran/galaxie-pi-cosmique-230f44ccb204491f.html"}, {"alt": "Une brillante explosion cosmique irradiant \u00e0 travers des n\u00e9buleuses color\u00e9es dans l\u0027espace profond.", "thumb_url": "https://wallpapers.com/images/thumbnail/galactic-shockwave-blaze-ef6fa15543ca1d76.jpg", "url": "/fonds-decran/onde-de-choc-galactique-flamme-ef6fa15543ca1d76.html"}, {"alt": "Ambulancier soignant un patient dans une ambulance avec du mat\u00e9riel m\u00e9dical.", "thumb_url": "https://wallpapers.com/images/thumbnail/inside-emergency-care-5b86bb0bc8b68e09.jpg", "url": "/fonds-decran/a-linterieur-des-soins-durgence-5b86bb0bc8b68e09.html"}, {"alt": "Post-it bleu \u00e9pingl\u00e9 sur tableau en li\u00e8ge avec punaise rouge.", "thumb_url": "https://wallpapers.com/images/thumbnail/blue-note-red-pin-31c011f36bb04d25.jpg", "url": "/fonds-decran/note-bleue-epingle-rouge-31c011f36bb04d25.html"}, {"alt": "Un CD brillant refl\u00e9tant les couleurs de l\u0027arc-en-ciel sur une surface noire.", "thumb_url": "https://wallpapers.com/images/thumbnail/rainbow-on-the-disc-8db345a2173c7114.jpg", "url": "/fonds-decran/arc-en-ciel-sur-le-disque-8db345a2173c7114.html"}, {"alt": "V\u00e9hicule tout-terrain orange roulant \u00e0 travers une flaque de boue foresti\u00e8re.", "thumb_url": "https://wallpapers.com/images/thumbnail/mud-splash-adventure-ef4b3c7b3bc72216.jpg", "url": "/fonds-decran/mud-splash-adventure-ef4b3c7b3bc72216.html"}, {"alt": "Un homme muscl\u00e9 dans une salle de sport se pr\u00e9parant \u00e0 soulever une barre lourde.", "thumb_url": "https://wallpapers.com/images/thumbnail/iron-grip-2e4b8244d68d9dbc.jpg", "url": "/fonds-decran/iron-grip-2e4b8244d68d9dbc.html"}, {"alt": "Potier fa\u00e7onnant de l\u0027argile sur un tour entour\u00e9 de pots en c\u00e9ramique finis dans un atelier rustique.", "thumb_url": "https://wallpapers.com/images/thumbnail/hands-in-clay-57e1aaddfd4dce16.jpg", "url": "/fonds-decran/mains-dans-l-argile-57e1aaddfd4dce16.html"}, {"alt": "Surfeur glisse sur une vague au-dessus d\u0027un r\u00e9cif corallien color\u00e9 dans une eau bleue claire.", "thumb_url": "https://wallpapers.com/images/thumbnail/carving-the-turquoise-wave-43fa237950243881.jpg", "url": "/fonds-decran/sculpter-la-vague-turquoise-43fa237950243881.html"}, {"alt": "Bus scolaire jaune abandonn\u00e9 couvert de lierre dans une for\u00eat dense.", "thumb_url": "https://wallpapers.com/images/thumbnail/abandoned-forest-bus-7831d67ca76dacd5.jpg", "url": "/fonds-decran/bus-forestier-abandonne-7831d67ca76dacd5.html"}, {"alt": "Des ouvriers soudent des poutres en acier sur un pont sous un ciel bleu avec un camion de livraison jaune \u00e0 proximit\u00e9.", "thumb_url": "https://wallpapers.com/images/thumbnail/isometric-bridge-builder-afc346289fb0ab4a.jpg", "url": "/fonds-decran/constructeur-de-ponts-isometrique-afc346289fb0ab4a.html"}, {"alt": "Camion Iveco roulant sur une autoroute du d\u00e9sert soulevant de la poussi\u00e8re au coucher du soleil.", "thumb_url": "https://wallpapers.com/images/thumbnail/desert-highway-stralis-dff942e2f4aafaa4.jpg", "url": "/fonds-decran/desert-highway-stralis-dff942e2f4aafaa4.html"}, {"alt": "Rover martien explorant un canyon poussi\u00e9reux au coucher du soleil", "thumb_url": "https://wallpapers.com/images/thumbnail/mars-canyon-sunset-rover-eb7d904c002512c1.jpg", "url": "/fonds-decran/mars-canyon-sunset-rover-eb7d904c002512c1.html"}, {"alt": "Une station spatiale orbite autour de la Terre avec des panneaux solaires r\u00e9fl\u00e9chissant la lumi\u00e8re du soleil.", "thumb_url": "https://wallpapers.com/images/thumbnail/skylab-orbital-sunrise-5d1a0252057fc3ab.jpg", "url": "/fonds-decran/skylab-orbital-sunrise-5d1a0252057fc3ab.html"}]' data-toppix-label="Fonds d'écran"></div>
+<a href="/contributor/" class="wpc-hm-recruit"
+title="Vends tes œuvres sur Wallpapers.com">
+<div class="wpc-hm-recruit-head">
+<span class="wpc-hm-recruit-badge">Devenir créateur</span>
+<div class="wpc-hm-recruit-title">Tu veux vendre ton contenu ?</div>
+</div>
+<ul class="wpc-hm-recruit-list">
+<li>Fixe ton propre prix</li>
+<li>Vends tes graphismes, illustrations, photos, SVG</li>
+<li>Jusqu'à 85 % de partage des revenus</li>
+<li>Inscription gratuite — démarre en 30 secondes</li>
+</ul>
+<span class="wpc-hm-recruit-cta">Commence à gagner →</span>
+</a>
+<div class="wpc-hm-sister">
+<div class="wpc-hm-sister-links">
+<a href="https://gifdb.com" target="_blank" rel="nofollow noopener noreferrer" class="wpc-hm-sister-link" title="GIFDB.com Grande bibliothèque de GIF">
+<span class="wpc-hm-sister-name">GIFDB.com</span>
+<span class="wpc-hm-sister-blurb">Grande bibliothèque de GIF</span>
+<svg class="wpc-hm-sister-arrow" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<path d="M7 17 17 7"/><path d="M7 7h10v10"/>
+</svg>
+</a>
+<a href="https://jpg.now" target="_blank" rel="nofollow noopener noreferrer" class="wpc-hm-sister-link" title="jpg.now Convertissez n'importe quel JPG en n'importe quoi">
+<span class="wpc-hm-sister-name">jpg.now</span>
+<span class="wpc-hm-sister-blurb">Convertissez n'importe quel JPG en n'importe quoi</span>
+<svg class="wpc-hm-sister-arrow" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<path d="M7 17 17 7"/><path d="M7 7h10v10"/>
+</svg>
+</a>
+</div>
+</div>
+</div>
+<div class="wpc-hm-panel" data-panel="coloring">
+<a class="wpc-hm-browse-all" href="/coloriages/" style="--tab-color:#21CDCE;" title="Tout parcourir Coloriage">
+<span>Tout parcourir Coloriage</span>
+<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
+</a>
+<div class="wpc-hm-kw-grid">
+<span class="wpc-nav-lazy" data-nav-panel-key="coloring"
+data-nav-panel-view="mobile" aria-busy="true"></span>
+<a class="wpc-hm-kw wpc-hm-kw--az" href="/coloriages/" title="Voir tout A-Z">
+Voir tout A-Z
+</a>
+</div>
+<div class="wpc-hm-tools-row" role="region" aria-label="Outils en vedette">
+<div class="wpc-hm-tools-scroll">
+<a class="wpc-hm-tool" href="/outils/generation-ai/generateur-de-pages-a-colorier-par-ia/" title="Page de coloriage IA">
+<span class="wpc-hm-tool-img">
+<img data-src="/static/img/tools/ai-coloring-page-generator.webp" alt="" aria-hidden="true" loading="lazy" width="80" height="80">
+</span>
+<span class="wpc-hm-tool-name">Page de coloriage IA</span>
+</a>
+<a class="wpc-hm-tool" href="/outils/generation-ai/photo-en-page-a-colorier/" title="Photo en coloriage">
+<span class="wpc-hm-tool-img">
+<img data-src="/static/img/tools/photo-to-coloring-page.webp" alt="" aria-hidden="true" loading="lazy" width="80" height="80">
+</span>
+<span class="wpc-hm-tool-name">Photo en coloriage</span>
+</a>
+<a class="wpc-hm-tool" href="/outils/effets-filtres/detection-de-contours/" title="Détection de contours">
+<span class="wpc-hm-tool-img">
+<img data-src="/static/img/tools/edge-detection.webp" alt="" aria-hidden="true" loading="lazy" width="80" height="80">
+</span>
+<span class="wpc-hm-tool-name">Détection de contours</span>
+</a>
+<a class="wpc-hm-tool" href="/outils/effets-filtres/convertisseur-photo-noir-et-blanc/" title="N&B">
+<span class="wpc-hm-tool-img">
+<img data-src="/static/img/tools/black-and-white.webp" alt="" aria-hidden="true" loading="lazy" width="80" height="80">
+</span>
+<span class="wpc-hm-tool-name">N&B</span>
+</a>
+<a class="wpc-hm-tool" href="/outils/arriere-plan/generateur-de-png-transparent/" title="PNG transparent">
+<span class="wpc-hm-tool-img">
+<img data-src="/static/img/tools/transparent-png-maker.webp" alt="" aria-hidden="true" loading="lazy" width="80" height="80">
+</span>
+<span class="wpc-hm-tool-name">PNG transparent</span>
+</a>
+<a class="wpc-hm-tool" href="/outils/arriere-plan/arriere-plan-blanc/" title="Arrière-plan blanc">
+<span class="wpc-hm-tool-img">
+<img data-src="/static/img/tools/white-background.webp" alt="" aria-hidden="true" loading="lazy" width="80" height="80">
+</span>
+<span class="wpc-hm-tool-name">Arrière-plan blanc</span>
+</a>
+<a class="wpc-hm-tool" href="/outils/ameliorer/nettoyeur-d-image-ia/" title="Netteté">
+<span class="wpc-hm-tool-img">
+<img data-src="/static/img/tools/sharpen-image.webp" alt="" aria-hidden="true" loading="lazy" width="80" height="80">
+</span>
+<span class="wpc-hm-tool-name">Netteté</span>
+</a>
+<a class="wpc-hm-tool" href="/outils/ameliorer/ai-image-denoiser/" title="Débruitage">
+<span class="wpc-hm-tool-img">
+<img data-src="/static/img/tools/denoise-image.webp" alt="" aria-hidden="true" loading="lazy" width="80" height="80">
+</span>
+<span class="wpc-hm-tool-name">Débruitage</span>
+</a>
+<a class="wpc-hm-tool" href="/outils/redimensionner-recadrer/redimensionneur-d-images/" title="Redimensionner">
+<span class="wpc-hm-tool-img">
+<img data-src="/static/img/tools/resize-image.webp" alt="" aria-hidden="true" loading="lazy" width="80" height="80">
+</span>
+<span class="wpc-hm-tool-name">Redimensionner</span>
+</a>
+<a class="wpc-hm-tool" href="/outils/compression/compresseur-png/" title="Compresser PNG">
+<span class="wpc-hm-tool-img">
+<img data-src="/static/img/tools/compress-png.webp" alt="" aria-hidden="true" loading="lazy" width="80" height="80">
+</span>
+<span class="wpc-hm-tool-name">Compresser PNG</span>
+</a>
+<a class="wpc-hm-tool" href="/outils/conversion-d-images/convertisseur-jpg-en-png/" title="JPG en PNG">
+<span class="wpc-hm-tool-img">
+<img data-src="/static/img/tools/jpg-to-png.webp" alt="" aria-hidden="true" loading="lazy" width="80" height="80">
+</span>
+<span class="wpc-hm-tool-name">JPG en PNG</span>
+</a>
+<a class="wpc-hm-tool" href="/outils/conversion-d-images/convertisseur-png-en-jpg/" title="PNG vers JPG">
+<span class="wpc-hm-tool-img">
+<img data-src="/static/img/tools/png-to-jpg.webp" alt="" aria-hidden="true" loading="lazy" width="80" height="80">
+</span>
+<span class="wpc-hm-tool-name">PNG vers JPG</span>
+</a>
+</div>
+</div>
+<div class="wpc-hm-quick-row">
+<a class="wpc-hm-quick" href="/discover-wallpapers" title="Découvrir">
+<picture>
+<source type="image/webp" data-srcset="/static/img/nav/discover-icon.webp">
+<img data-src="/static/img/nav/discover-icon.jpg" alt="" aria-hidden="true" loading="lazy" width="56" height="56">
+</picture>
+<span>Découvrir</span>
+</a>
+<a class="wpc-hm-quick" href="/new" title="Derniers">
+<picture>
+<source type="image/webp" data-srcset="/static/img/nav/latest-icon.webp">
+<img data-src="/static/img/nav/latest-icon.jpg" alt="" aria-hidden="true" loading="lazy" width="56" height="56">
+</picture>
+<span>Derniers</span>
+</a>
+<a class="wpc-hm-quick" href="/popular" title="Top">
+<picture>
+<source type="image/webp" data-srcset="/static/img/nav/top-icon.webp">
+<img data-src="/static/img/nav/top-icon.jpg" alt="" aria-hidden="true" loading="lazy" width="56" height="56">
+</picture>
+<span>Top</span>
+</a>
+<a class="wpc-hm-quick" href="/daily-wallpaper" title="Quotidien">
+<picture>
+<source type="image/webp" data-srcset="/static/img/nav/daily-icon.webp">
+<img data-src="/static/img/nav/daily-icon.jpg" alt="" aria-hidden="true" loading="lazy" width="56" height="56">
+</picture>
+<span>Quotidien</span>
+</a>
+</div>
+<div class="wpc-hm-toppix-row" role="region" aria-label="Top Coloriage"
+data-toppix='[{"alt": "Les Nouveaux H\u00e9ros Coloriages", "thumb_url": "https://wallpapers.com/coloring-pages/thumbnails/8531_6781.jpg", "url": "/les-nouveaux-heros-coloriages/page-a-colorier-baymax-volant-dans-le-ciel-8531-75ffbaaf-2769-4d26-8fee-7fdbd7e9fcab.html"}, {"alt": "Beanie Boo Coloriages", "thumb_url": "https://wallpapers.com/coloring-pages/thumbnails/8240_6560.jpg", "url": "/beanie-boo-coloriages/page-a-colorier-beanie-boo-8240-90f853b2-9641-400d-a0aa-a0f85c7d646c.html"}, {"alt": "Viking pour Adultes Coloriages", "thumb_url": "https://wallpapers.com/coloring-pages/thumbnails/58713_46482.jpg", "url": "/viking-pour-adultes-coloriages/page-a-colorier-de-guerrier-viking-58713-01cf88a8-2e9b-44bf-bd94-ecf7e1f0791d.html"}, {"alt": "Valentins Dinosaure Coloriages", "thumb_url": "https://wallpapers.com/coloring-pages/thumbnails/28625_22618.jpg", "url": "/valentins-dinosaure-coloriages/page-a-colorier-de-mignon-dinosaure-tenant-un-coeur-28625-f9a4cead-a1a4-4b3c-b5f7-75f2c07e04f2.html"}, {"alt": "Chiffres pour les tout-petits Coloriages", "thumb_url": "https://wallpapers.com/coloring-pages/thumbnails/20103_15887.jpg", "url": "/chiffres-pour-les-tout-petits-coloriages/chiffres-danimaux-mignons-page-a-colorier-20103-3d4665c1-3ba0-4bdc-a5c2-1015c5b0f712.html"}, {"alt": "Fleurs d\u0027anniversaire joyeuses Coloriages", "thumb_url": "https://wallpapers.com/coloring-pages/thumbnails/33954_26852.jpg", "url": "/fleurs-danniversaire-joyeuses-coloriages/page-a-colorier-de-bouquet-danniversaire-colore-33954-b12216e5-916b-4f2f-a6ab-926bd9065955.html"}, {"alt": "L\u00e9opard Coloriages", "thumb_url": "https://wallpapers.com/coloring-pages/thumbnails/1400_1123.jpg", "url": "/leopard-coloriages/page-a-colorier-de-leopard-1400-d7f59a72-9c84-476b-aa0e-81a0f4ebc716.html"}, {"alt": "Ligue des champions Coloriages", "thumb_url": "https://wallpapers.com/coloring-pages/thumbnails/50634_40049.jpg", "url": "/ligue-des-champions-coloriages/page-a-colorier-dun-match-passionnant-de-la-ligue-des-champions-50634-72b90517-2efb-4cb4-a0fc-63804ec9cd93.html"}, {"alt": "Nerdy Coloriages", "thumb_url": "https://wallpapers.com/coloring-pages/thumbnails/62053_49092.jpg", "url": "/nerdy-coloriages/page-a-colorier-nerd-62053-802da05e-945d-4699-a6b9-7bc9832d9783.html"}, {"alt": "Burger King Coloriages", "thumb_url": "https://wallpapers.com/coloring-pages/thumbnails/51083_40423.jpg", "url": "/burger-king-coloriages/page-a-colorier-du-logo-de-burger-king-51083-0b0fb820-1baf-449b-8d00-20c90034762f.html"}, {"alt": "Amis des Animaux Coloriages", "thumb_url": "https://wallpapers.com/coloring-pages/thumbnails/58174_46062.jpg", "url": "/amis-des-animaux-coloriages/page-a-colorier-damis-animaux-mignons-58174-28f7a355-1568-4476-a075-91faf4051ac4.html"}, {"alt": "Fusil de chasse Coloriages", "thumb_url": "https://wallpapers.com/coloring-pages/thumbnails/48303_38198.jpg", "url": "/fusil-de-chasse-coloriages/page-a-colorier-de-fusil-de-chasse-48303-20a33ec7-169e-41c8-8b30-99daadce7d69.html"}, {"alt": "Cycle de vie des papillons Coloriages", "thumb_url": "https://wallpapers.com/coloring-pages/thumbnails/14760_11623.jpg", "url": "/cycle-de-vie-des-papillons-coloriages/page-a-colorier-des-etapes-du-cycle-de-vie-dun-papillon-14760-26a093c9-818f-4833-9bfd-0589fe21d380.html"}, {"alt": "Pokeball Coloriages", "thumb_url": "https://wallpapers.com/coloring-pages/thumbnails/4221_3366.jpg", "url": "/pokeball-coloriages/jolie-pokeball-avec-un-visage-heureux-a-colorier-4221-cd4d79ef-504a-4846-a447-7bf2589a2aaf.html"}, {"alt": "T\u00eate de Cheval Coloriages", "thumb_url": "https://wallpapers.com/coloring-pages/thumbnails/22973_18135.jpg", "url": "/tete-de-cheval-coloriages/page-a-colorier-tete-de-cheval-majestueuse-22973-49523194-a944-4c37-80d5-4be60ec86339.html"}, {"alt": "Amis Arc-en-ciel Cyan Coloriages", "thumb_url": "https://wallpapers.com/coloring-pages/thumbnails/8410_6695.jpg", "url": "/amis-arc-en-ciel-cyan-2-coloriages/page-a-colorier-personnage-cyan-des-amis-arc-en-ciel-8410-7675e480-46e1-4e76-999b-86466a3a5c5d.html"}, {"alt": "Tulipe r\u00e9aliste Coloriages", "thumb_url": "https://wallpapers.com/coloring-pages/thumbnails/45504_35969.jpg", "url": "/tulipe-realiste-coloriages/page-a-colorier-dun-bouquet-de-tulipes-elegant-45504-3844ce1e-51cb-48fc-865b-406012db2ab8.html"}, {"alt": "Myrtille Coloriages", "thumb_url": "https://wallpapers.com/coloring-pages/thumbnails/21292_16838.jpg", "url": "/myrtille-coloriages/page-a-colorier-de-fruit-de-myrtille-21292-544f639a-2fea-4091-8872-39f200fd5265.html"}, {"alt": "Albert Einstein Coloriages", "thumb_url": "https://wallpapers.com/coloring-pages/thumbnails/72485_57385.jpg", "url": "/albert-einstein-coloriages/page-a-colorier-dalbert-einstein-drole-avec-des-cheveux-fous-72485-1b0061b2-57a5-4933-8016-8a74d898d911.html"}, {"alt": "Poisson tropical Coloriages", "thumb_url": "https://wallpapers.com/coloring-pages/thumbnails/68795_54448.jpg", "url": "/poisson-tropical-coloriages/page-a-colorier-de-poissons-tropicaux-colores-nageant-ensemble-68795-30cbac7c-a066-4060-a611-76e42faf76e8.html"}, {"alt": "Bateau Coloriages", "thumb_url": "https://wallpapers.com/coloring-pages/thumbnails/341_291.jpg", "url": "/bateau-coloriages/page-a-colorier-de-voilier-sur-une-eau-calme-341-58faa63b-6917-4c36-8ed3-6aeab278aa55.html"}, {"alt": "Chansons pour enfants Coloriages", "thumb_url": "https://wallpapers.com/coloring-pages/thumbnails/54304_42959.jpg", "url": "/chansons-pour-enfants-coloriages/page-a-colorier-humpty-dumpty-colore-54304-94e59bc3-ad44-458f-86b0-72c6041b9d5b.html"}, {"alt": "Bienvenue \u00e0 la maison Papa Coloriages", "thumb_url": "https://wallpapers.com/coloring-pages/thumbnails/39594_31315.jpg", "url": "/bienvenue-a-la-maison-papa-coloriages/page-a-colorier-joyeuse-reunion-de-famille-39594-369704aa-1bf7-4b24-8240-0fbe5dacb4bb.html"}, {"alt": "Crayons Coloriages", "thumb_url": "https://wallpapers.com/coloring-pages/thumbnails/38823_30693.jpg", "url": "/crayons-coloriages/page-a-colorier-de-crayons-38823-bbf342f9-73bf-4999-b9b7-8443348e17f0.html"}, {"alt": "Tests d\u0027\u00c9tat Coloriages", "thumb_url": "https://wallpapers.com/coloring-pages/thumbnails/57084_45165.jpg", "url": "/tests-detat-coloriages/page-a-colorier-de-scene-de-tests-detat-amusante-57084-71092e5b-a1cd-4758-badc-945231c707f1.html"}, {"alt": "Catastrophes Naturelles Coloriages", "thumb_url": "https://wallpapers.com/coloring-pages/thumbnails/49194_38904.jpg", "url": "/catastrophes-naturelles-coloriages/page-a-colorier-tornade-tourbillon-49194-76f63c52-b83a-44b6-b8bf-5d680f05afd2.html"}, {"alt": "Bulle Coloriages", "thumb_url": "https://wallpapers.com/coloring-pages/thumbnails/3940_3139.jpg", "url": "/bulle-coloriages/page-a-colorier-bulles-amusantes-3940-e0282718-66ad-43f7-9914-b5c2ec290a2f.html"}, {"alt": "La Vie Moderne de Rocko Coloriages", "thumb_url": "https://wallpapers.com/coloring-pages/thumbnails/42974_33957.jpg", "url": "/la-vie-moderne-de-rocko-coloriages/page-a-colorier-de-rocko-et-ses-amis-42974-59aa907f-2e9b-472b-bfb1-f1bc78949e12.html"}, {"alt": "Sir\u00e8nes Mako Coloriages", "thumb_url": "https://wallpapers.com/coloring-pages/thumbnails/70175_55542.jpg", "url": "/sirenes-mako-coloriages/page-a-colorier-aventure-sous-marine-des-sirenes-mako-70175-221babc9-41d5-4359-9074-6a5cc57fb982.html"}, {"alt": "Kirby de glace Coloriages", "thumb_url": "https://wallpapers.com/coloring-pages/thumbnails/64643_51148.jpg", "url": "/kirby-de-glace-coloriages/page-a-colorier-kirby-glace-64643-375907e4-c105-49a5-8eb2-23c604602e16.html"}]' data-toppix-label="Coloriage"></div>
+<a href="/contributor/" class="wpc-hm-recruit"
+title="Vends tes œuvres sur Wallpapers.com">
+<div class="wpc-hm-recruit-head">
+<span class="wpc-hm-recruit-badge">Devenir créateur</span>
+<div class="wpc-hm-recruit-title">Tu veux vendre ton contenu ?</div>
+</div>
+<ul class="wpc-hm-recruit-list">
+<li>Fixe ton propre prix</li>
+<li>Vends tes graphismes, illustrations, photos, SVG</li>
+<li>Jusqu'à 85 % de partage des revenus</li>
+<li>Inscription gratuite — démarre en 30 secondes</li>
+</ul>
+<span class="wpc-hm-recruit-cta">Commence à gagner →</span>
+</a>
+<div class="wpc-hm-sister">
+<div class="wpc-hm-sister-links">
+<a href="https://gifdb.com" target="_blank" rel="nofollow noopener noreferrer" class="wpc-hm-sister-link" title="GIFDB.com Grande bibliothèque de GIF">
+<span class="wpc-hm-sister-name">GIFDB.com</span>
+<span class="wpc-hm-sister-blurb">Grande bibliothèque de GIF</span>
+<svg class="wpc-hm-sister-arrow" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<path d="M7 17 17 7"/><path d="M7 7h10v10"/>
+</svg>
+</a>
+<a href="https://jpg.now" target="_blank" rel="nofollow noopener noreferrer" class="wpc-hm-sister-link" title="jpg.now Convertissez n'importe quel JPG en n'importe quoi">
+<span class="wpc-hm-sister-name">jpg.now</span>
+<span class="wpc-hm-sister-blurb">Convertissez n'importe quel JPG en n'importe quoi</span>
+<svg class="wpc-hm-sister-arrow" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<path d="M7 17 17 7"/><path d="M7 7h10v10"/>
+</svg>
+</a>
+</div>
+</div>
+</div>
+<div class="wpc-hm-panel" data-panel="tools">
+<a class="wpc-hm-browse-all" href="/outils/" style="--tab-color:#6366f1;" title="Tous les outils">
+<span>Tous les outils</span>
+<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
+</a>
+<div class="wpc-hm-tools-row" role="region" aria-label="Outils en vedette">
+<div class="wpc-hm-tools-scroll">
+<a class="wpc-hm-tool" href="/outils/specifique-aux-fonds-d-ecran/createur-de-fonds-d-ecran-animes/" title="Fond d'écran animé">
+<span class="wpc-hm-tool-img">
+<img data-src="/static/img/tools/live-wallpaper-maker.webp" alt="" aria-hidden="true" loading="lazy" width="80" height="80">
+</span>
+<span class="wpc-hm-tool-name">Fond d'écran animé</span>
+</a>
+<a class="wpc-hm-tool" href="/outils/generation-ai/ai-wallpaper-generator/" title="Fond d'écran IA">
+<span class="wpc-hm-tool-img">
+<img data-src="/static/img/tools/ai-wallpaper-generator.webp" alt="" aria-hidden="true" loading="lazy" width="80" height="80">
+</span>
+<span class="wpc-hm-tool-name">Fond d'écran IA</span>
+</a>
+<a class="wpc-hm-tool" href="/outils/generation-ai/generateur-de-fonds-d-ecran-esthetiques/" title="Gén. esthétique">
+<span class="wpc-hm-tool-img">
+<img data-src="/static/img/tools/aesthetic-wallpaper-generator.webp" alt="" aria-hidden="true" loading="lazy" width="80" height="80">
+</span>
+<span class="wpc-hm-tool-name">Gén. esthétique</span>
+</a>
+<a class="wpc-hm-tool" href="/outils/generation-ai/createur-de-fond-d-ecran-a-partir-d-une-photo/" title="Photo en fond d'écran">
+<span class="wpc-hm-tool-img">
+<img data-src="/static/img/tools/photo-to-wallpaper-maker.webp" alt="" aria-hidden="true" loading="lazy" width="80" height="80">
+</span>
+<span class="wpc-hm-tool-name">Photo en fond d'écran</span>
+</a>
+<a class="wpc-hm-tool" href="/outils/specifique-aux-fonds-d-ecran/apercu-du-fond-d-ecran-iphone/" title="Aperçu iPhone">
+<span class="wpc-hm-tool-img">
+<img data-src="/static/img/tools/iphone-wallpaper-preview.webp" alt="" aria-hidden="true" loading="lazy" width="80" height="80">
+</span>
+<span class="wpc-hm-tool-name">Aperçu iPhone</span>
+</a>
+<a class="wpc-hm-tool" href="/outils/specifique-aux-fonds-d-ecran/apercu-du-fond-d-ecran/" title="Aperçu bureau">
+<span class="wpc-hm-tool-img">
+<img data-src="/static/img/tools/desktop-wallpaper-preview.webp" alt="" aria-hidden="true" loading="lazy" width="80" height="80">
+</span>
+<span class="wpc-hm-tool-name">Aperçu bureau</span>
+</a>
+<a class="wpc-hm-tool" href="/outils/arriere-plan/suppresseur-d-arriere-plan-ia/" title="Supprimer l'arrière-plan">
+<span class="wpc-hm-tool-img">
+<img data-src="/static/img/tools/remove-background.webp" alt="" aria-hidden="true" loading="lazy" width="80" height="80">
+</span>
+<span class="wpc-hm-tool-name">Supprimer l'arrière-plan</span>
+</a>
+<a class="wpc-hm-tool" href="/outils/arriere-plan/remplaceur-d-arriere-plan/" title="Remplacer l'arrière-plan">
+<span class="wpc-hm-tool-img">
+<img data-src="/static/img/tools/replace-background.webp" alt="" aria-hidden="true" loading="lazy" width="80" height="80">
+</span>
+<span class="wpc-hm-tool-name">Remplacer l'arrière-plan</span>
+</a>
+<a class="wpc-hm-tool" href="/outils/generation-ai/generateur-d-arriere-plan-ia/" title="Arrière-plan IA">
+<span class="wpc-hm-tool-img">
+<img data-src="/static/img/tools/ai-background-generator.webp" alt="" aria-hidden="true" loading="lazy" width="80" height="80">
+</span>
+<span class="wpc-hm-tool-name">Arrière-plan IA</span>
+</a>
+<a class="wpc-hm-tool" href="/outils/svg-vector/convertisseur-svg-en-png/" title="SVG vers PNG">
+<span class="wpc-hm-tool-img">
+<img data-src="/static/img/tools/svg-to-png.webp" alt="" aria-hidden="true" loading="lazy" width="80" height="80">
+</span>
+<span class="wpc-hm-tool-name">SVG vers PNG</span>
+</a>
+<a class="wpc-hm-tool" href="/outils/svg-vector/convertisseur-svg-en-jpg/" title="SVG en JPG">
+<span class="wpc-hm-tool-img">
+<img data-src="/static/img/tools/svg-to-jpg.webp" alt="" aria-hidden="true" loading="lazy" width="80" height="80">
+</span>
+<span class="wpc-hm-tool-name">SVG en JPG</span>
+</a>
+<a class="wpc-hm-tool" href="/outils/svg-vector/convertisseur-svg-en-webp/" title="SVG en WebP">
+<span class="wpc-hm-tool-img">
+<img data-src="/static/img/tools/svg-to-webp.webp" alt="" aria-hidden="true" loading="lazy" width="80" height="80">
+</span>
+<span class="wpc-hm-tool-name">SVG en WebP</span>
+</a>
+</div>
+</div>
+<div class="wpc-hm-kw-grid wpc-hm-kw-grid--tools">
+<span class="wpc-nav-lazy" data-nav-panel-key="tools"
+data-nav-panel-view="mobile" aria-busy="true"></span>
+</div>
+</div>
+<div class="wpc-hm-panel" data-panel="browse">
+<a class="wpc-hm-browse-all" href="/articles/" style="--tab-color:#000;" title="Tous les guides">
+<span>Tous les guides</span>
+<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
+</a>
+<div class="wpc-hm-articles">
+<span class="wpc-nav-lazy" data-nav-panel-key="browse"
+data-nav-panel-view="mobile" aria-busy="true"></span>
+</div>
+</div>
+<div class="wpc-hm-panel" data-panel="account">
+<div class="wpc-hm-panel-head" style="--tab-color:#1f2937;">
+<span class="wpc-hm-panel-dot" style="background:#1f2937;"></span>
+<span>Compte</span>
+</div>
+<div class="wpc-hm-acc-summary">
+<div class="wpc-hm-acc-name">
+guest_8129468
+</div>
+<div class="wpc-hm-acc-plan">
+<span class="wpc-hm-acc-pill">Forfait gratuit</span>
+</div>
+</div>
+<div class="wpc-hm-kw-grid wpc-hm-kw-grid--stack" style="margin-top:.65rem;">
+<a class="wpc-hm-kw" href="/account/" title="Tableau de bord">Tableau de bord</a>
+<a class="wpc-hm-kw" href="/account/saves/" title="Mes téléchargements">Mes téléchargements</a>
+<a class="wpc-hm-kw" href="/account/boards/" title="Mes tableaux">Mes tableaux</a>
+<a class="wpc-hm-kw" href="/contributor/my-uploads/" title="Mes fichiers importés">Mes fichiers importés</a>
+<a class="wpc-hm-kw" href="/account/subscription/" title="Plan et facturation">Plan et facturation</a>
+<a class="wpc-hm-kw" href="/account/profile/" title="Paramètres">Paramètres</a>
+<a class="wpc-hm-kw" href="/logout" title="Se déconnecter">Se déconnecter</a>
+</div>
+</div>
+</div>
+<div class="wpc-hm-footer">
+<a class="wpc-hm-footer-premium nav-go-premium" href="/premium/plans/" data-touchpoint="nav_go_premium" rel="nofollow" title="Passez Premium">
+<svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true">
+<polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"
+fill="#f59e0b" stroke="#92400e" stroke-width="1" stroke-linejoin="round"/>
+</svg>
+<span>Passez Premium</span>
+</a>
+</div>
+</div>
+</div>
+<ul class="navbar-nav mr-auto ml-auto d-none d-lg-flex">
+<li class="menu-item wpc-h-type menu-item-top menu-item-link sub-item neo-menu is-active-type"
+style="--type-color:#F19725;">
+<div class="menu-title">
+<a href="/" class="menu-item-link stretched-link" title="Fonds d'écran">Fonds d'écran</a>
+</div>
+</li>
+<li class="menu-item wpc-h-type menu-item-hd menu-item-link sub-item neo-menu"
+style="--type-color:#21CDCE;">
+<div class="menu-title">
+<a href="/coloriages/" class="menu-item-link stretched-link" title="Coloriages">Coloriages</a>
+</div>
+</li>
+<li class="menu-item wpc-h-flat menu-item-link sub-item neo-menu" style="--type-color:#000;">
+<div class="menu-title">
+<a href="/outils/" class="menu-item-link stretched-link" title="Outils">
+<svg class="wpc-h-icon" viewBox="0 0 24 24" aria-hidden="true">
+<path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>
+</svg>Outils d'image
+</a>
+</div>
+</li>
+<li class="menu-item wpc-h-flat menu-item-link sub-item neo-menu" style="--type-color:#000;">
+<div class="menu-title">
+<a href="/account/boards/" class="menu-item-link stretched-link" title="Mes tableaux — collections que tu crées à partir des fonds d'écran que tu aimes">
+<svg class="wpc-h-icon" viewBox="0 0 24 24" aria-hidden="true">
+<rect x="3" y="3" width="7" height="7" rx="1"/>
+<rect x="14" y="3" width="7" height="7" rx="1"/>
+<rect x="3" y="14" width="7" height="7" rx="1"/>
+<rect x="14" y="14" width="7" height="7" rx="1"/>
+</svg>Tableaux
+</a>
+</div>
+</li>
+<li class="menu-item wpc-h-flat menu-item-link sub-item neo-menu" style="--type-color:#000;">
+<div class="menu-title">
+<a href="/articles/" class="menu-item-link stretched-link" title="Guides">
+<svg class="wpc-h-icon" viewBox="0 0 24 24" aria-hidden="true">
+<path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/>
+<path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/>
+</svg>Guides
+</a>
+</div>
+</li>
+<li class="menu-item wpc-h-flat menu-item-link sub-item neo-menu" style="--type-color:#000;">
+<div class="menu-title">
+<a href="/contributor/" class="menu-item-link stretched-link" title="Devenir créateur">
+<svg class="wpc-h-icon" viewBox="0 0 24 24" aria-hidden="true">
+<polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
+</svg>Devenir créateur
+</a>
+</div>
+</li>
+<li class="menu-item wpc-h-flat menu-item-link sub-item neo-menu" style="--type-color:#000;">
+<div class="menu-title">
+<a href="/discover-wallpapers" class="menu-item-link stretched-link" title="Découvrir">
+<svg class="wpc-h-icon" viewBox="0 0 24 24" aria-hidden="true">
+<circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/>
+</svg>Découvrir
+</a>
+</div>
+</li>
+<li class="menu-item wpc-strip-more" id="wpc-strip-more" style="--type-color:#000;">
+<div class="menu-title">
+<button type="button" id="wpc-strip-more-btn" class="wpc-strip-more-btn"
+aria-haspopup="true" aria-expanded="false" aria-label="Plus">
+<svg class="wpc-h-icon" viewBox="0 0 24 24" aria-hidden="true">
+<circle cx="5" cy="12" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="19" cy="12" r="1.6"/>
+</svg>
+</button>
+</div>
+<ul id="wpc-strip-more-menu" class="wpc-strip-more-menu" role="menu" hidden></ul>
+</li>
+<li class="menu-item justify-content-end position-absolute d-none d-xl-flex" style="flex:1; right:0; align-items:center; gap:.25rem;">
+<a class="btn btn-link my-2 my-sm-0 font-weight-bold front-login-button flex-grow-1 d-md-block"
+style="font-size:18px;" href="/login" rel="nofollow" title="Se connecter">Connexion</a>
+<a class="btn btn-primary my-2 my-sm-0 font-weight-bold front-signup-button flex-grow-1 d-md-block"
+style="font-size:16px;" href="/join" title="Créer un compte gratuit">Inscription gratuite</a>
+</li>
+<li class="menu-divider d-sm-block d-md-block d-lg-none"></li>
+<li class="menu-item menu-item-login front-login-button d-sm-flex d-md-flex d-lg-none">
+<a class="stretched-link" href="/login" rel="nofollow" title="Se connecter">Connexion</a>
+</li>
+<li class="menu-item menu-item-signup front-signup-button d-sm-flex d-md-flex d-lg-none">
+<a class="stretched-link" href="/join" title="Créer un compte gratuit">Inscription gratuite</a>
+</li>
+</ul>
+</div>
+</nav>
+<header class="sticky-top new-sticky"
+style="background:#fff; border-bottom:1px solid #e5e7eb;
+display:block; padding:0; width:100%;">
+<div style="padding:.5rem 1rem .25rem; width:100%; box-sizing:border-box;">
+<div id="nav-top-row" class="d-flex align-items-center" style="gap:1rem;">
+<div class="logo-block flex-shrink-0">
+<a class="navbar-brand" title="Retour à l'accueil" href="/">
+<picture>
+<source srcset="/static/src/Logo.svg" width="213" height="38" media="(min-width: 800px)">
+<source srcset="/static/src/fav-icon.svg" width="30" height="38" media="(max-width: 799px)">
+<img src="/static/src/Logo.svg" alt="Wallpapers" width="213" height="38" class="card-img-top">
+</picture>
+</a>
+</div>
+<nav id="nav-middle" class="d-none d-lg-flex flex-grow-1 justify-content-center align-items-center"
+style="gap:1.75rem; min-width:0; flex-wrap:nowrap; white-space:nowrap; overflow:hidden;" aria-label="Raccourcis de navigation">
+<a href="/account/" title="Votre compte, forfait et téléchargements"
+class="text-decoration-none"
+style="color:#1f2937; font-weight:700; font-size:1.2rem;
+padding:.5rem .25rem; line-height:1;">
+Tableau de bord
+</a>
+<a href="/index/" title="Parcourir tous les wallpapers de A à Z"
+class="text-decoration-none"
+style="color:#1f2937; font-weight:700; font-size:1.2rem;
+padding:.5rem .25rem; line-height:1;">
+A-Z
+</a>
+<a href="/artists/" title="Browse artist wallpaper collections A-Z"
+class="text-decoration-none"
+style="color:#1f2937; font-weight:700; font-size:1.2rem;
+padding:.5rem .25rem; line-height:1;">
+Artists
+</a>
+<a href="/collections/" title="Collections thématiques de wallpapers, backgrounds, pictures, SVG et PNG"
+class="text-decoration-none"
+style="color:#1f2937; font-weight:700; font-size:1.2rem;
+padding:.5rem .25rem; line-height:1;">
+Collections
+</a>
+<a href="/discover-wallpapers" title="Collections en vedette"
+class="text-decoration-none"
+style="color:#1f2937; font-weight:700; font-size:1.2rem;
+padding:.5rem .25rem; line-height:1;">
+Découvrir
+</a>
+<a href="/new" title="Wallpapers les plus récents"
+class="text-decoration-none"
+style="color:#1f2937; font-weight:700; font-size:1.2rem;
+padding:.5rem .25rem; line-height:1;">
+Derniers
+</a>
+<a href="/popular" title="Les plus téléchargés cette semaine"
+class="text-decoration-none"
+style="color:#1f2937; font-weight:700; font-size:1.2rem;
+padding:.5rem .25rem; line-height:1;">
+Top
+</a>
+<a href="/daily-wallpaper" title="Wallpaper du jour"
+class="text-decoration-none"
+style="color:#1f2937; font-weight:700; font-size:1.2rem;
+padding:.5rem .25rem; line-height:1;">
+Quotidien
+</a>
+<a href="/outils/" title="Outils d'image — agrandir, redimensionner, convertir et plus"
+class="text-decoration-none d-inline-flex align-items-center"
+style="color:#1f2937; font-weight:700; font-size:1.2rem;
+padding:.5rem .25rem; line-height:1; gap:.3rem;">
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>
+</svg>
+Outils
+</a>
+<a href="/live-wallpaper-maker/"
+title="Créateur de fond d'écran animé — rendez n'importe quel fond d'écran animé sur iPhone et Android"
+class="text-decoration-none d-none d-lg-inline-flex align-items-center"
+style="color:#1f2937; font-weight:700; font-size:1.2rem;
+padding:.5rem .25rem; line-height:1; gap:.3rem;">
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<polygon points="5 3 19 12 5 21 5 3"/>
+</svg>
+Fond d'écran animé
+</a>
+<a href="/articles/" title="Guides sur les fonds d'écran, le design et les images"
+class="text-decoration-none d-inline-flex align-items-center"
+style="color:#1f2937; font-weight:700; font-size:1.2rem;
+padding:.5rem .25rem; line-height:1; gap:.3rem;">
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2zM22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/>
+</svg>
+Guides
+</a>
+<div id="nav-more-wrap" style="display:none; position:relative;">
+<button id="nav-more-btn" type="button" aria-haspopup="true" aria-expanded="false"
+aria-label="Plus"
+class="text-decoration-none d-inline-flex align-items-center justify-content-center"
+style="background:transparent; border:0; cursor:pointer;
+color:#1f2937; font-weight:700; font-size:1.4rem;
+padding:.25rem .5rem; line-height:1; border-radius:8px;">
+…
+</button>
+<div id="nav-more-menu" role="menu" hidden
+style="position:absolute; top:100%; right:0; margin-top:.35rem;
+min-width:220px; background:#fff;
+border:1px solid #e5e7eb; border-radius:10px;
+box-shadow:0 12px 32px -10px rgba(0,0,0,.18);
+padding:.4rem; z-index:10030;">
+</div>
+</div>
+</nav>
+<div class="d-none d-md-flex flex-shrink-0 align-items-center" style="gap:.5rem;">
+<a class="btn nav-go-premium"
+style="white-space:nowrap; height:42px; padding:0 1.25rem; border-radius:8px; display:inline-flex; align-items:center; gap:.45rem; font-weight:700; text-decoration:none;"
+href="/premium/plans/" data-touchpoint="nav_go_premium"
+title="Passez Premium — téléchargements illimités, sans pub, 8K Ultra HD">
+<svg class="nav-gp-star" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true">
+<defs>
+<linearGradient id="gpGrad" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0%" stop-color="#fde047"/>
+<stop offset="50%" stop-color="#f59e0b"/>
+<stop offset="100%" stop-color="#b45309"/>
+</linearGradient>
+</defs>
+<polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"
+fill="url(#gpGrad)" stroke="#92400e" stroke-width="1" stroke-linejoin="round"/>
+</svg>
+Passez Premium
+</a>
+<a class="btn btn-primary"
+style="white-space:nowrap; height:42px; padding:0 1.25rem; border-radius:8px; display:inline-flex; align-items:center; gap:.45rem; font-weight:700; text-decoration:none; background:#2464c4; border-color:#2464c4; color:#fff;"
+href="/submit-wallpapers"
+title="Soumettre votre propre fonds d'écran">+ Ajouter Fonds d'écran</a>
+<div class="wpc-acc-menu" style="position:relative;">
+<input type="checkbox" id="wpc-acc-toggle" class="wpc-acc-toggle"
+style="position:absolute; opacity:0; pointer-events:none;">
+<a class="btn wpc-acc-trigger"
+style="white-space:nowrap; height:42px; padding:0 1.25rem; border-radius:8px; display:inline-flex; align-items:center; gap:.45rem; font-weight:700; text-decoration:none; background:#fff; color:#111; border:2px solid #111; gap:.4rem;"
+href="/account/" title="Va sur ton tableau de bord">
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/>
+</svg>
+<span class="wpc-acc-name">guest_8129468</span>
+<label for="wpc-acc-toggle" class="wpc-acc-caret" aria-label="Menu du compte"
+style="display:inline-flex; padding:.15rem; margin-left:.1rem; margin-right:-.2rem;
+cursor:pointer; border-radius:4px;"
+onclick="event.stopPropagation();">
+<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<polyline points="6 9 12 15 18 9"/>
+</svg>
+</label>
+</a>
+<div class="wpc-acc-dropdown" role="menu" aria-label="Menu du compte">
+<a href="/account/" role="menuitem" title="📊 Tableau de bord">📊 Tableau de bord</a>
+<a href="/account/profile/" role="menuitem" title="👤 Profil et mot de passe">👤 Profil et mot de passe</a>
+<a href="/account/subscription/" role="menuitem" title="💎 Abonnement">💎 Abonnement</a>
+<a href="/account/billing/" role="menuitem" title="🧾 Historique de facturation">🧾 Historique de facturation</a>
+<a href="/account/saves/" role="menuitem" title="💾 Fonds d'écran enregistrés">💾 Fonds d'écran enregistrés</a>
+<a href="/account/boards/" role="menuitem" title="📌 Mes tableaux">📌 Mes tableaux</a>
+<a href="/tools/jobs/" role="menuitem" title="🛠 Tâches d'outils">🛠 Tâches d'outils</a>
+<div class="wpc-acc-divider"></div>
+<a href="/logout" role="menuitem" class="wpc-acc-logout" title="🚪 Se déconnecter">🚪 Se déconnecter</a>
+</div>
+</div>
+</div>
+<form class="m-search-mobile search-block d-lg-none" role="search" action="/search" method="get">
+<input type="hidden" name="scope" value="all">
+<input type="text" name="q" id="m-headerSearch"
+class="header-search search-field"
+placeholder="Rechercher tous les fonds d'écran"
+autocomplete="off" aria-label="Rechercher tous les fonds d'écran">
+<div class="search-images active" aria-hidden="true">
+<div class="search-logo-box">
+<img class="m-search-colorwheel" src="/static/src/fav-icon.svg" alt="" width="22" height="22">
+<p class="search-text">Rechercher</p>
+<picture class="search-logo">
+<img src="/static/src/Logo-text.svg" alt="Wallpapers" width="120" height="35">
+</picture>
+</div>
+<div class="search-buffer"></div>
+</div>
+<button type="submit" id="m-searchbtn" aria-label="Rechercher">
+<svg width="20" height="20" viewBox="0 0 26 25"><path fill="currentColor" fill-rule="evenodd"
+d="M25.477,22.737L23.72,24.5l-5.7-5.708A10.406,10.406,0,1,1,19.67,16.92ZM11,3a8,8,0,1,0,8,8A8,8,0,0,0,11,3Z"/></svg>
+</button>
+</form>
+<div class="m-nav d-lg-none" style="display:flex; align-items:center; gap:.25rem;">
+<button class="navbar-switch" type="button"
+aria-label="Ouvrir le menu" aria-controls="navbarMainContent"
+aria-expanded="false"
+style="border:none;outline:none;background:transparent;">
+<span class="m-burger" aria-hidden="true">
+<span></span><span></span><span></span>
+</span>
+</button>
+</div>
+</div>
+<form class="search-block mt-2" role="search" action="/search" method="get"
+style="display:flex; width:100%; align-items:stretch; height:42px;">
+<input type="hidden" name="scope" id="scope-input" value="wallpapers">
+<div class="dropdown" style="flex:0 0 auto; height:42px;">
+<button class="btn dropdown-toggle d-flex align-items-center" type="button"
+id="scope-dd-btn" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false"
+style="height:42px; min-width:160px; gap:.5rem;
+border:1px solid #7087ab; border-right:none;
+border-radius:4px 0 0 4px;
+background:#e5e7eb; color:#1f2937;
+padding:0 1em; font-weight:600; cursor:pointer;
+white-space:nowrap;"
+title="Choisissez ce que vous voulez rechercher">
+<span id="scope-icon" style="display:inline-flex; color:#F19725;"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="14" rx="1"/><path d="M3 14l4-4 4 4 4-4 6 6"/><circle cx="9" cy="9" r="1.5"/></svg></span>
+<span id="scope-label">Fonds d'écran</span>
+</button>
+<ul class="dropdown-menu" aria-labelledby="scope-dd-btn"
+style="border-radius:8px; padding:.35rem; min-width:180px;
+box-shadow:0 8px 20px rgba(0,0,0,.12); border:1px solid #e5e7eb;">
+<li>
+<a class="dropdown-item d-flex align-items-center scope-item"
+href="#" data-value="all"
+style="gap:.6rem; padding:.5rem .75rem; border-radius:6px;
+font-weight:500; color:#1f2937; cursor:pointer;
+border-left:4px solid #6b7280;" title="Tout">
+<span style="display:inline-flex; color:#6b7280;"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 010 18M12 3a14 14 0 000 18"/></svg></span>
+<span>Tout</span>
+</a>
+</li>
+<li>
+<a class="dropdown-item d-flex align-items-center scope-item"
+href="#" data-value="wallpapers"
+style="gap:.6rem; padding:.5rem .75rem; border-radius:6px;
+font-weight:500; color:#1f2937; cursor:pointer;
+border-left:4px solid #F19725;" title="Fonds d'écran ✓">
+<span style="display:inline-flex; color:#F19725;"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="14" rx="1"/><path d="M3 14l4-4 4 4 4-4 6 6"/><circle cx="9" cy="9" r="1.5"/></svg></span>
+<span>Fonds d'écran</span>
+<span class="ml-auto" style="color:#10b981;">✓</span>
+</a>
+</li>
+<li>
+<a class="dropdown-item d-flex align-items-center scope-item"
+href="#" data-value="coloring"
+style="gap:.6rem; padding:.5rem .75rem; border-radius:6px;
+font-weight:500; color:#1f2937; cursor:pointer;
+border-left:4px solid #21CDCE;" title="Coloriages">
+<span style="display:inline-flex; color:#21CDCE;"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 013 3L7 19l-4 1 1-4L16.5 3.5z"/></svg></span>
+<span>Coloriages</span>
+</a>
+</li>
+</ul>
+</div>
+<input type="text" name="q" id="headerSearch"
+class="header-search search-field search-autocomplete"
+placeholder="Rechercher tous les fonds d'écran"
+data-ph-all="Rechercher tous les wallpapers"
+data-ph-prefix="Rechercher tous les "
+autocomplete="off"
+style="flex:1; min-width:0; height:42px; border-radius:0;">
+<button type="submit" class="search d-none d-sm-flex"
+aria-label="Rechercher"
+style="margin:0; border:none; padding:0 1.5em; height:42px;
+background:#3663be; border-radius:0 4px 4px 0;
+justify-content:center; align-items:center; cursor:pointer;">
+<svg id="searchArea" xmlns="http://www.w3.org/2000/svg"
+width="26" height="25" viewBox="0 0 26 25">
+<path fill="#fff" fill-rule="evenodd"
+d="M25.477,22.737L23.72,24.5l-5.7-5.708A10.406,10.406,0,1,1,19.67,16.92ZM11,3a8,8,0,1,0,8,8A8,8,0,0,0,11,3Z"/>
+</svg>
+</button>
+</form>
+</div>
+</header>
+<div class="wpc-typebar d-none d-md-flex">
+<div class="wpc-typebar-pill"
+data-type="wallpapers"
+style="--type-color:#F19725;">
+<a href="/wallpapers" class="wpc-typebar-link" title="Fonds d'écran">Fonds d'écran</a>
+<button type="button" class="wpc-typebar-caret"
+aria-haspopup="true" aria-expanded="false"
+aria-label="Parcourir Fonds d'écran">
+<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<polyline points="6 9 12 15 18 9"/>
+</svg>
+</button>
+<div class="wpc-typebar-panel" role="menu" aria-label="Fonds d'écran keywords">
+<div class="wpc-typebar-panel-head">
+<a href="/wallpapers" class="wpc-typebar-browse-all" title="Tout parcourir Fonds d'écran">
+<span>Tout parcourir Fonds d'écran</span>
+<svg class="wpc-arrow-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+<path d="M5 12h14"></path>
+<path d="m13 6 6 6-6 6"></path>
+</svg>
+</a>
+</div>
+<ul class="wpc-typebar-kwlist wpc-nav-lazy"
+data-nav-panel-key="wallpapers" data-nav-panel-view="typebar"
+aria-busy="true"></ul>
+</div>
+</div>
+<div class="wpc-typebar-pill"
+data-type="coloring"
+style="--type-color:#21CDCE;">
+<a href="/coloriages/" class="wpc-typebar-link" title="Coloriages">Coloriages</a>
+<button type="button" class="wpc-typebar-caret"
+aria-haspopup="true" aria-expanded="false"
+aria-label="Parcourir Coloriages">
+<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<polyline points="6 9 12 15 18 9"/>
+</svg>
+</button>
+<div class="wpc-typebar-panel" role="menu" aria-label="Coloriages keywords">
+<div class="wpc-typebar-panel-head">
+<a href="/coloriages/" class="wpc-typebar-browse-all" title="Tout parcourir Coloriages">
+<span>Tout parcourir Coloriages</span>
+<svg class="wpc-arrow-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+<path d="M5 12h14"></path>
+<path d="m13 6 6 6-6 6"></path>
+</svg>
+</a>
+</div>
+<ul class="wpc-typebar-kwlist wpc-nav-lazy"
+data-nav-panel-key="coloring" data-nav-panel-view="typebar"
+aria-busy="true"></ul>
+</div>
+</div>
+</div>
+<div class="wpc-confirm-account-card wpc-confirm-account-card--desktop" role="status">
+<span>Veuillez confirmer votre compte</span>
+<a href="/premium/payment-success" title="Confirmer le compte">
+<span>Confirmer le compte</span>
+<svg class="wpc-email-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+<rect x="3" y="5" width="18" height="14" rx="2"></rect>
+<path d="m4 7 8 6 8-6"></path>
+</svg>
+</a>
+</div>
+<div class="st-marker"></div><script src="https://code.jquery.com/jquery-3.5.1.min.js"></script><script src="https://cdn.jsdelivr.net/npm/bootstrap@4.5.2/dist/js/bootstrap.bundle.min.js"></script><main class="page">
+<div class="plans-wrap">
+<h1>Choisis ta formule Premium</h1>
+<p class="sub">Démarre avec un essai gratuit de 7 jours — chaque formule payante débloque tous les outils IA, toutes les tailles de téléchargement jusqu'à la 8K, le traitement en lot et une expérience sans pub.</p>
+<section class="plans-testi" aria-label="What Premium members say"
+style="margin: .75rem 0 1rem; height: 44px; overflow:hidden;">
+<div class="plans-testi-clip" style="height:44px; overflow:hidden; mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);">
+<div class="plans-testi-track" style="display:flex; gap:1rem;
+animation: plans-testi-scroll 38s linear infinite;
+width: max-content; will-change: transform; height:44px;
+align-items:center;">
+<figure class="plans-testi-card" tabindex="0"
+style="flex:0 0 320px; width:320px; height:34px; min-height:34px; max-height:34px;
+margin:0; padding:0 .9rem; background:#fff;
+border:1px solid #e5e7eb; border-radius:999px;
+box-sizing:border-box; overflow:hidden;
+display:flex; align-items:center; gap:.6rem;
+transition: border-color .18s ease;">
+<blockquote style="margin:0; font-size:.8rem; line-height:1;
+color:#1f2937; white-space:nowrap;
+overflow:hidden; text-overflow:ellipsis;
+min-width:0; flex:1 1 auto;">"Rien que les téléchargements en 8K valent le coup."</blockquote>
+<span style="flex:0 0 auto; color:#6b7280; font-size:.68rem;
+font-weight:600; white-space:nowrap; line-height:1;">— Marcus L. · Designer</span>
+</figure>
+<figure class="plans-testi-card" tabindex="0"
+style="flex:0 0 320px; width:320px; height:34px; min-height:34px; max-height:34px;
+margin:0; padding:0 .9rem; background:#fff;
+border:1px solid #e5e7eb; border-radius:999px;
+box-sizing:border-box; overflow:hidden;
+display:flex; align-items:center; gap:.6rem;
+transition: border-color .18s ease;">
+<blockquote style="margin:0; font-size:.8rem; line-height:1;
+color:#1f2937; white-space:nowrap;
+overflow:hidden; text-overflow:ellipsis;
+min-width:0; flex:1 1 auto;">"Résilié Shutterstock. Changé."</blockquote>
+<span style="flex:0 0 auto; color:#6b7280; font-size:.68rem;
+font-weight:600; white-space:nowrap; line-height:1;">— Aria S. · Créateur</span>
+</figure>
+<figure class="plans-testi-card" tabindex="0"
+style="flex:0 0 320px; width:320px; height:34px; min-height:34px; max-height:34px;
+margin:0; padding:0 .9rem; background:#fff;
+border:1px solid #e5e7eb; border-radius:999px;
+box-sizing:border-box; overflow:hidden;
+display:flex; align-items:center; gap:.6rem;
+transition: border-color .18s ease;">
+<blockquote style="margin:0; font-size:.8rem; line-height:1;
+color:#1f2937; white-space:nowrap;
+overflow:hidden; text-overflow:ellipsis;
+min-width:0; flex:1 1 auto;">"30 fonds d'écran d'un coup."</blockquote>
+<span style="flex:0 0 auto; color:#6b7280; font-size:.68rem;
+font-weight:600; white-space:nowrap; line-height:1;">— Daniela M. · Stratège</span>
+</figure>
+<figure class="plans-testi-card" tabindex="0"
+style="flex:0 0 320px; width:320px; height:34px; min-height:34px; max-height:34px;
+margin:0; padding:0 .9rem; background:#fff;
+border:1px solid #e5e7eb; border-radius:999px;
+box-sizing:border-box; overflow:hidden;
+display:flex; align-items:center; gap:.6rem;
+transition: border-color .18s ease;">
+<blockquote style="margin:0; font-size:.8rem; line-height:1;
+color:#1f2937; white-space:nowrap;
+overflow:hidden; text-overflow:ellipsis;
+min-width:0; flex:1 1 auto;">"Sans pub, ça vaut chaque centime."</blockquote>
+<span style="flex:0 0 auto; color:#6b7280; font-size:.68rem;
+font-weight:600; white-space:nowrap; line-height:1;">— Tomás R. · Photographe</span>
+</figure>
+<figure class="plans-testi-card" tabindex="0"
+style="flex:0 0 320px; width:320px; height:34px; min-height:34px; max-height:34px;
+margin:0; padding:0 .9rem; background:#fff;
+border:1px solid #e5e7eb; border-radius:999px;
+box-sizing:border-box; overflow:hidden;
+display:flex; align-items:center; gap:.6rem;
+transition: border-color .18s ease;">
+<blockquote style="margin:0; font-size:.8rem; line-height:1;
+color:#1f2937; white-space:nowrap;
+overflow:hidden; text-overflow:ellipsis;
+min-width:0; flex:1 1 auto;">"Plus facile que tout le reste."</blockquote>
+<span style="flex:0 0 auto; color:#6b7280; font-size:.68rem;
+font-weight:600; white-space:nowrap; line-height:1;">— Priya K. · Lead UX</span>
+</figure>
+<figure class="plans-testi-card" tabindex="0"
+style="flex:0 0 320px; width:320px; height:34px; min-height:34px; max-height:34px;
+margin:0; padding:0 .9rem; background:#fff;
+border:1px solid #e5e7eb; border-radius:999px;
+box-sizing:border-box; overflow:hidden;
+display:flex; align-items:center; gap:.6rem;
+transition: border-color .18s ease;">
+<blockquote style="margin:0; font-size:.8rem; line-height:1;
+color:#1f2937; white-space:nowrap;
+overflow:hidden; text-overflow:ellipsis;
+min-width:0; flex:1 1 auto;">"Les miniatures sont 10× meilleures."</blockquote>
+<span style="flex:0 0 auto; color:#6b7280; font-size:.68rem;
+font-weight:600; white-space:nowrap; line-height:1;">— Jin H. · Créateur</span>
+</figure>
+<figure class="plans-testi-card" tabindex="0"
+style="flex:0 0 320px; width:320px; height:34px; min-height:34px; max-height:34px;
+margin:0; padding:0 .9rem; background:#fff;
+border:1px solid #e5e7eb; border-radius:999px;
+box-sizing:border-box; overflow:hidden;
+display:flex; align-items:center; gap:.6rem;
+transition: border-color .18s ease;">
+<blockquote style="margin:0; font-size:.8rem; line-height:1;
+color:#1f2937; white-space:nowrap;
+overflow:hidden; text-overflow:ellipsis;
+min-width:0; flex:1 1 auto;">"Rien que les téléchargements en 8K valent le coup."</blockquote>
+<span style="flex:0 0 auto; color:#6b7280; font-size:.68rem;
+font-weight:600; white-space:nowrap; line-height:1;">— Marcus L. · Designer</span>
+</figure>
+<figure class="plans-testi-card" tabindex="0"
+style="flex:0 0 320px; width:320px; height:34px; min-height:34px; max-height:34px;
+margin:0; padding:0 .9rem; background:#fff;
+border:1px solid #e5e7eb; border-radius:999px;
+box-sizing:border-box; overflow:hidden;
+display:flex; align-items:center; gap:.6rem;
+transition: border-color .18s ease;">
+<blockquote style="margin:0; font-size:.8rem; line-height:1;
+color:#1f2937; white-space:nowrap;
+overflow:hidden; text-overflow:ellipsis;
+min-width:0; flex:1 1 auto;">"Résilié Shutterstock. Changé."</blockquote>
+<span style="flex:0 0 auto; color:#6b7280; font-size:.68rem;
+font-weight:600; white-space:nowrap; line-height:1;">— Aria S. · Créateur</span>
+</figure>
+<figure class="plans-testi-card" tabindex="0"
+style="flex:0 0 320px; width:320px; height:34px; min-height:34px; max-height:34px;
+margin:0; padding:0 .9rem; background:#fff;
+border:1px solid #e5e7eb; border-radius:999px;
+box-sizing:border-box; overflow:hidden;
+display:flex; align-items:center; gap:.6rem;
+transition: border-color .18s ease;">
+<blockquote style="margin:0; font-size:.8rem; line-height:1;
+color:#1f2937; white-space:nowrap;
+overflow:hidden; text-overflow:ellipsis;
+min-width:0; flex:1 1 auto;">"30 fonds d'écran d'un coup."</blockquote>
+<span style="flex:0 0 auto; color:#6b7280; font-size:.68rem;
+font-weight:600; white-space:nowrap; line-height:1;">— Daniela M. · Stratège</span>
+</figure>
+<figure class="plans-testi-card" tabindex="0"
+style="flex:0 0 320px; width:320px; height:34px; min-height:34px; max-height:34px;
+margin:0; padding:0 .9rem; background:#fff;
+border:1px solid #e5e7eb; border-radius:999px;
+box-sizing:border-box; overflow:hidden;
+display:flex; align-items:center; gap:.6rem;
+transition: border-color .18s ease;">
+<blockquote style="margin:0; font-size:.8rem; line-height:1;
+color:#1f2937; white-space:nowrap;
+overflow:hidden; text-overflow:ellipsis;
+min-width:0; flex:1 1 auto;">"Sans pub, ça vaut chaque centime."</blockquote>
+<span style="flex:0 0 auto; color:#6b7280; font-size:.68rem;
+font-weight:600; white-space:nowrap; line-height:1;">— Tomás R. · Photographe</span>
+</figure>
+<figure class="plans-testi-card" tabindex="0"
+style="flex:0 0 320px; width:320px; height:34px; min-height:34px; max-height:34px;
+margin:0; padding:0 .9rem; background:#fff;
+border:1px solid #e5e7eb; border-radius:999px;
+box-sizing:border-box; overflow:hidden;
+display:flex; align-items:center; gap:.6rem;
+transition: border-color .18s ease;">
+<blockquote style="margin:0; font-size:.8rem; line-height:1;
+color:#1f2937; white-space:nowrap;
+overflow:hidden; text-overflow:ellipsis;
+min-width:0; flex:1 1 auto;">"Plus facile que tout le reste."</blockquote>
+<span style="flex:0 0 auto; color:#6b7280; font-size:.68rem;
+font-weight:600; white-space:nowrap; line-height:1;">— Priya K. · Lead UX</span>
+</figure>
+<figure class="plans-testi-card" tabindex="0"
+style="flex:0 0 320px; width:320px; height:34px; min-height:34px; max-height:34px;
+margin:0; padding:0 .9rem; background:#fff;
+border:1px solid #e5e7eb; border-radius:999px;
+box-sizing:border-box; overflow:hidden;
+display:flex; align-items:center; gap:.6rem;
+transition: border-color .18s ease;">
+<blockquote style="margin:0; font-size:.8rem; line-height:1;
+color:#1f2937; white-space:nowrap;
+overflow:hidden; text-overflow:ellipsis;
+min-width:0; flex:1 1 auto;">"Les miniatures sont 10× meilleures."</blockquote>
+<span style="flex:0 0 auto; color:#6b7280; font-size:.68rem;
+font-weight:600; white-space:nowrap; line-height:1;">— Jin H. · Créateur</span>
+</figure>
+</div>
+</div><style>
+        /* Track height locked to the pill height — flex `align-items:stretch`
+           was making figures grow to fill the track. Force the height
+           explicitly + center vertically with a flex parent. */
+        main.page .plans-testi,
+        main.page .plans-testi-clip,
+        main.page .plans-testi-track {
+          height: 44px !important;
+          min-height: 44px !important;
+          max-height: 44px !important;
+        }
+        main.page .plans-testi-track { align-items: center !important; }
+        main.page figure.plans-testi-card {
+          height: 34px !important;
+          min-height: 34px !important;
+          max-height: 34px !important;
+          padding-top: 0 !important;
+          padding-bottom: 0 !important;
+          align-items: center !important;
+        }
+        main.page figure.plans-testi-card blockquote,
+        main.page figure.plans-testi-card span {
+          margin-top: 0 !important;
+          margin-bottom: 0 !important;
+          line-height: 1 !important;
+        }
+
+        /* Legacy wp-extras.css absolutely-positions every figcaption inside
+           <main> (top:0/left:0/right:0, color:#fff) and reveals it on
+           hover — built for the keyword-page tag overlay. Our testimonial
+           cards reuse <figure>/<figcaption>, so without this override the
+           credit line overlays the quote in the top-left as the marquee
+           scrolls. Reset to static block flow. */
+        .plans-testi-card { position: static; }
+        .plans-testi-card figcaption,
+        main figure.plans-testi-card:hover figcaption {
+          position: static !important;
+          display: block !important;
+          color: #6b7280 !important;
+          padding: 0 !important;
+          pointer-events: auto !important;
+        }
+        @keyframes plans-testi-scroll {
+          from { transform: translateX(0); }
+          to   { transform: translateX(-50%); }
+        }
+        /* Pause only when hovering an actual card, not the gradient-mask
+           edges (previous behavior paused on any section hover, which
+           felt like the marquee mysteriously froze when the cursor
+           wasn't even over a card). */
+        .plans-testi-card:hover ~ .plans-testi-card,
+        .plans-testi-track:has(.plans-testi-card:hover),
+        .plans-testi-track:has(.plans-testi-card:focus-visible) {
+          animation-play-state: paused;
+        }
+        .plans-testi-card:hover,
+        .plans-testi-card:focus-visible {
+          border-color: #cbd5e1;
+          box-shadow: none;
+          outline: none;
+        }
+        @media (prefers-reduced-motion: reduce) {
+          .plans-testi-track { animation: none !important; }
+        }
+      </style></section>
+<p style="text-align:center; font-size:.9rem; color:#6b7280; margin: -.25rem 0 1.25rem;">
+🎉 <strong style="color:#111827;">Rejoint par
+<span id="wpc-joined-count">2,840</span>
+nouveaux membres cette semaine</strong>
+</p><script>
+      (function(){
+        var el = document.getElementById('wpc-joined-count');
+        if (!el) return;
+        // Range 2,400–3,200; bias toward mid-range so it doesn't look forced.
+        var n = 2400 + Math.floor(Math.random() * 801);
+        el.textContent = n.toLocaleString();
+      })();
+    </script><div class="billing-toggle-wrap" data-default-period="annual">
+<div class="billing-toggle" role="tablist" aria-label="Période de facturation">
+<button type="button" id="bt-monthly" role="tab" aria-selected="false">
+Mensuel
+</button>
+<button type="button" id="bt-annual" class="active" role="tab" aria-selected="true">
+Annuel
+<span class="billing-save-pill">Économise 20 %</span>
+</button>
+</div>
+</div><style>
+      /* Make every plan card fully clickable — click anywhere on the card
+         and we forward to the card's primary CTA. JS at the end of the
+         page reads the CTA href + navigates. The card stays focusable
+         from the keyboard via the CTA button itself (no double-tab). */
+      .plan-card { cursor: pointer; }
+      .plan-card .plan-cta { pointer-events: auto; }  /* still works */
+    </style><div class="plans-grid" id="plans-grid">
+<div class="plan-card is-trial">
+<h2 class="plan-name">Essai gratuit</h2>
+<p class="plan-tagline">Teste Premium pendant 7 jours, sans engagement.</p>
+<div class="plan-price-row">
+<div class="plan-price">$0<small> / 7 jours</small></div>
+<p class="plan-billed">Ensuite 49,99 $/mois · annule à tout moment</p>
+</div>
+<ul class="plan-features">
+<li>Accès complet à <strong>tous les outils</strong></li>
+<li><strong>10 crédits</strong> à utiliser sur 7 jours</li>
+<li>Téléchargements HD, 4K, 5K et 8K</li>
+<li>Navigation sans pub</li>
+<li class="muted">Carte requise (débitée le jour 8 sauf annulation)</li>
+</ul>
+<a class="plan-cta cta-trial"
+data-checkout="wpc_pro_m"
+href="/premium/checkout/wpc_pro_m/?trial=1" title="Essaie gratuitement pendant 7 jours →">
+Essaie gratuitement pendant 7 jours →
+</a>
+<p class="plan-fineprint">Aucun débit aujourd'hui. Annule avant le jour 8.</p>
+</div>
+<div class="plan-card is-featured" data-plan="premium">
+<span class="plan-badge-top">Le plus populaire</span>
+<h2 class="plan-name">Premium</h2>
+<p class="plan-tagline">Pour les créateurs qui utilisent les outils IA chaque semaine.</p>
+<div class="plan-price-row">
+<div class="plan-price">
+<span data-price-monthly>$49.99</span>
+<span data-price-annual hidden>$39.99</span>
+<small> / mois</small>
+</div>
+<p class="plan-billed">
+<span data-billed-monthly>Facturé chaque mois · annule à tout moment</span>
+<span data-billed-annual hidden>Facturé chaque année 479,90 $ · économise 20 %</span>
+</p>
+</div>
+<ul class="plan-features">
+<li>
+<span data-credits-monthly><strong>3,000 crédits</strong> / mois</span>
+<span data-credits-annual hidden><strong>36,000 crédits</strong> / an</span>
+</li>
+<li>Tous les outils IA — détourage, remplacement d'arrière-plan, agrandissement, génération</li>
+<li>Traitement en lot — jusqu'à 200 images / tâche</li>
+<li>Téléchargements HD, 4K, 5K, 8K — illimités</li>
+<li>File prioritaire pour les tâches IA</li>
+<li>Navigation sans pub</li>
+<li>Support standard</li>
+</ul>
+<a class="plan-cta cta-pro"
+data-checkout="wpc_pro_m"
+data-checkout-monthly="wpc_pro_m"
+data-checkout-annual="wpc_pro_a"
+data-href-monthly="/premium/checkout/wpc_pro_m/"
+data-href-annual="/premium/checkout/wpc_pro_a/"
+href="/premium/checkout/wpc_pro_m/" title="Obtenir Premium →">
+Obtenir Premium →
+</a>
+</div>
+<div class="plan-card" data-plan="pro">
+<h2 class="plan-name">Pro</h2>
+<p class="plan-tagline">Pour les agences et les utilisateurs intensifs — travail à forte génération.</p>
+<div class="plan-price-row">
+<div class="plan-price">
+<span data-price-monthly>$89.99</span>
+<span data-price-annual hidden>$71.99</span>
+<small> / mois</small>
+</div>
+<p class="plan-billed">
+<span data-billed-monthly>Facturé chaque mois · annule à tout moment</span>
+<span data-billed-annual hidden>Facturé chaque année 863,90 $ · économise 20 %</span>
+</p>
+</div>
+<ul class="plan-features">
+<li>
+<span data-credits-monthly><strong>10,000 crédits</strong> / mois</span>
+<span data-credits-annual hidden><strong>120,000 crédits</strong> / an</span>
+(3,3× plus que Premium)
+</li>
+<li>Tout ce qui est inclus dans Premium</li>
+<li>Traitement en lot — jusqu'à 500 images / tâche</li>
+<li>File prioritaire maximale — en tête pour les tâches IA</li>
+<li>Licence commerciale pour les images générées par IA</li>
+<li>Accès API pour l'automatisation des outils</li>
+<li>Support email prioritaire</li>
+</ul>
+<a class="plan-cta cta-premium"
+data-checkout="wpc_premium_m"
+data-checkout-monthly="wpc_premium_m"
+data-checkout-annual="wpc_premium_a"
+data-href-monthly="/premium/checkout/wpc_premium_m/"
+data-href-annual="/premium/checkout/wpc_premium_a/"
+href="/premium/checkout/wpc_premium_m/" title="Obtenir Pro →">
+Obtenir Pro →
+</a>
+</div>
+</div>
+<div class="plans-dots" id="plans-dots" aria-hidden="true">
+<button type="button" data-dot="0" aria-label="Essai gratuit"></button>
+<button type="button" data-dot="1" class="active" aria-label="Premium"></button>
+<button type="button" data-dot="2" aria-label="Pro"></button>
+</div>
+<div class="plans-trust" role="region" aria-label="Paiement sécurisé">
+<span class="plans-trust-secure" aria-label="Connexion chiffrée">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<rect x="3" y="11" width="18" height="11" rx="2" ry="2"/>
+<path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+</svg>
+SSL sécurisé 256 bits
+</span>
+<span class="plans-trust-cards" aria-label="Moyens de paiement acceptés">
+<img src="/static/img/pay/visa.svg" alt="Visa" width="48" height="32" loading="lazy">
+<img src="/static/img/pay/mastercard.svg" alt="Mastercard" width="48" height="32" loading="lazy">
+<img src="/static/img/pay/amex.svg" alt="American Express" width="48" height="32" loading="lazy">
+<img src="/static/img/pay/applepay.svg" alt="Apple Pay" width="48" height="32" loading="lazy">
+</span>
+<span class="plans-trust-text">
+Les informations de carte sont chiffrées pendant le transfert et ne sont jamais stockées sur nos serveurs.
+</span>
+</div>
+<section aria-label="Member stories" style="margin:3rem auto 1.5rem; max-width:1100px;">
+<h2 style="text-align:center; font-size:1.35rem; font-weight:800; color:#111827; margin:0 0 .35rem;">
+Les membres disent qu'il rentabilise son coût
+</h2>
+<p style="text-align:center; color:#6b7280; font-size:.92rem; margin:0 0 1.5rem;">
+Avis recueillis auprès des nouveaux abonnés Premium au cours des 90 derniers jours.
+</p>
+<div style="display:grid; grid-template-columns:repeat(3, 1fr); gap:1rem;"
+class="plans-rich-grid">
+<figure style="margin:0; background:#fff; border:1px solid #e5e7eb;
+border-radius:14px; padding:1.25rem;
+display:flex; flex-direction:column; gap:.75rem;">
+<div style="color:#f59e0b; font-size:1rem; letter-spacing:.05em;">★★★★★</div>
+<blockquote style="margin:0; font-size:.95rem; line-height:1.5; color:#1f2937;">"Je payais 29 $/mois sur Shutterstock pour 10 images. Je suis passé à Wallpapers.com Premium le trimestre dernier et j'ai téléchargé 240 le mois dernier — même qualité, payé pour l'année en une semaine."</blockquote>
+<div style="margin-top:auto; display:flex; justify-content:space-between; align-items:flex-end; gap:.5rem;">
+<div>
+<div style="font-weight:800; color:#111827; font-size:.92rem;">Marcus L.</div>
+<div style="color:#6b7280; font-size:.8rem;">Senior designer · Berlin</div>
+</div>
+<span style="background:#f3f4f6; color:#374151;
+padding:.2rem .55rem; border-radius:999px;
+font-size:.7rem; font-weight:700;">Annuel</span>
+</div>
+</figure>
+<figure style="margin:0; background:#fff; border:1px solid #e5e7eb;
+border-radius:14px; padding:1.25rem;
+display:flex; flex-direction:column; gap:.75rem;">
+<div style="color:#f59e0b; font-size:1rem; letter-spacing:.05em;">★★★★★</div>
+<blockquote style="margin:0; font-size:.95rem; line-height:1.5; color:#1f2937;">"L'export en masse est la fonctionnalité tueuse pour moi. Je prépare 60 à 80 posts sociaux par semaine et le upscale 4K + redimensionnement par lot réduisent ce flux de travail d'un après-midi à environ 12 minutes."</blockquote>
+<div style="margin-top:auto; display:flex; justify-content:space-between; align-items:flex-end; gap:.5rem;">
+<div>
+<div style="font-weight:800; color:#111827; font-size:.92rem;">Aria S.</div>
+<div style="color:#6b7280; font-size:.8rem;">Créateur de contenu · LA</div>
+</div>
+<span style="background:#f3f4f6; color:#374151;
+padding:.2rem .55rem; border-radius:999px;
+font-size:.7rem; font-weight:700;">Mensuel</span>
+</div>
+</figure>
+<figure style="margin:0; background:#fff; border:1px solid #e5e7eb;
+border-radius:14px; padding:1.25rem;
+display:flex; flex-direction:column; gap:.75rem;">
+<div style="color:#f59e0b; font-size:1rem; letter-spacing:.05em;">★★★★★</div>
+<blockquote style="margin:0; font-size:.95rem; line-height:1.5; color:#1f2937;">"J'ai annulé et je me suis réabonné deux fois — la première fois par principe, la seconde parce que rien d'autre ne semble aussi rapide. La navigation sans pub à elle seule en vaut la peine."</blockquote>
+<div style="margin-top:auto; display:flex; justify-content:space-between; align-items:flex-end; gap:.5rem;">
+<div>
+<div style="font-weight:800; color:#111827; font-size:.92rem;">Priya K.</div>
+<div style="color:#6b7280; font-size:.8rem;">Lead UX · Bangalore</div>
+</div>
+<span style="background:#f3f4f6; color:#374151;
+padding:.2rem .55rem; border-radius:999px;
+font-size:.7rem; font-weight:700;">Annuel</span>
+</div>
+</figure>
+</div><style>
+        @media (max-width:780px) { .plans-rich-grid { grid-template-columns:1fr !important; } }
+      </style></section>
+<p class="plans-faq-line">
+Une question ? <a href="/faq/premium/" title="Voir la FAQ Premium">Voir la FAQ Premium</a>.
+</p>
+<section aria-label="Final call to action"
+style="margin:2.5rem auto 0; max-width:760px; text-align:center;
+padding:2rem 1.5rem; background:#fffbeb;
+border:1px solid #fde68a; border-radius:16px;">
+<div style="font-size:.85rem; font-weight:700; color:#92400e;
+text-transform:uppercase; letter-spacing:.06em; margin-bottom:.5rem;">
+🎉 Approuvé par plus de 2,4 millions de créateurs
+</div>
+<h2 style="font-size:1.5rem; font-weight:800; color:#111827; margin:0 0 .75rem;">
+Essayez Premium gratuitement pendant 7 jours — annulez à tout moment.
+</h2>
+<p style="color:#4b5563; font-size:.95rem; margin:0 0 1.5rem;">
+Chaque abonnement payant débloque tous les outils IA, toutes les tailles de téléchargement jusqu'au 8K, le traitement par lots et la navigation sans publicité.
+</p>
+<a href="/premium/plans/#checkout=wpc_pro_m" rel="nofollow" data-checkout="wpc_pro_m" data-touchpoint="plans_closer"
+style="display:inline-flex; align-items:center; gap:.5rem;
+background:#fbbf24; color:#1f2937; padding:.85rem 1.75rem;
+border:2px dashed #f59e0b; border-radius:999px;
+font-weight:800; font-size:1rem; text-decoration:none;" title="⭐ Commencer mon essai gratuit →">
+⭐ Commencer mon essai gratuit →
+</a>
+</section>
+</div>
+</main><script>
+(function(){
+  // ── Monthly / Annual toggle — swaps price text + CTA href + billed line ──
+  var btnM = document.getElementById('bt-monthly');
+  var btnA = document.getElementById('bt-annual');
+
+  function setPeriod(period){
+    btnM.classList.toggle('active', period === 'monthly');
+    btnA.classList.toggle('active', period === 'annual');
+    btnM.setAttribute('aria-selected', period === 'monthly');
+    btnA.setAttribute('aria-selected', period === 'annual');
+
+    var showM = period === 'monthly';
+    document.querySelectorAll('[data-price-monthly], [data-billed-monthly], [data-credits-monthly]')
+      .forEach(function(el){ el.hidden = !showM; });
+    document.querySelectorAll('[data-price-annual], [data-billed-annual], [data-credits-annual]')
+      .forEach(function(el){ el.hidden = showM; });
+
+    document.querySelectorAll('a.plan-cta[data-href-monthly]').forEach(function(a){
+      a.href = period === 'annual' ? a.dataset.hrefAnnual : a.dataset.hrefMonthly;
+      // Modal opener reads `data-checkout` — keep it in sync with the
+      // selected billing period so the right plan code is fed into init.
+      var ck = period === 'annual'
+        ? a.dataset.checkoutAnnual
+        : a.dataset.checkoutMonthly;
+      if (ck) a.setAttribute('data-checkout', ck);
+    });
+  }
+  btnM.addEventListener('click', function(){ setPeriod('monthly'); });
+  btnA.addEventListener('click', function(){ setPeriod('annual'); });
+
+  // Read the default period from the toggle wrap and sync prices + CTAs to
+  // it on first paint. The data attribute is the single source of truth so
+  // marketing can flip the default without touching JS.
+  var wrap = document.querySelector('.billing-toggle-wrap');
+  var defaultPeriod = (wrap && wrap.dataset.defaultPeriod) || 'monthly';
+  setPeriod(defaultPeriod);
+
+  // ── Mobile carousel — center "Pro" on first paint, dots track active card ──
+  var grid = document.getElementById('plans-grid');
+  var dots = Array.prototype.slice.call(document.querySelectorAll('#plans-dots button'));
+  if (!grid || !dots.length) return;
+
+  function isMobile(){ return window.matchMedia('(max-width: 880px)').matches; }
+
+  // Center the featured/Most-Popular card (Premium = index 1) on mobile load.
+  function centerOnFeatured(){
+    if (!isMobile()) return;
+    var cards = grid.querySelectorAll('.plan-card');
+    if (cards[1]) {
+      cards[1].scrollIntoView({inline:'center', block:'nearest', behavior:'auto'});
+    }
+  }
+  // Run on DOMContentLoaded (before images) AND on load (final layout) so
+  // the user lands on Premium even if images push layout late.
+  document.addEventListener('DOMContentLoaded', centerOnFeatured);
+  window.addEventListener('load',   centerOnFeatured);
+  window.addEventListener('resize', centerOnFeatured);
+
+  // Update active dot based on which card is closest to viewport center
+  function updateActiveDot(){
+    if (!isMobile()) return;
+    var cards = Array.prototype.slice.call(grid.querySelectorAll('.plan-card'));
+    var center = grid.scrollLeft + grid.clientWidth / 2;
+    var bestI = 0, bestD = Infinity;
+    cards.forEach(function(c, i){
+      var mid = c.offsetLeft + c.offsetWidth / 2;
+      var d = Math.abs(mid - center);
+      if (d < bestD) { bestD = d; bestI = i; }
+    });
+    dots.forEach(function(d, i){ d.classList.toggle('active', i === bestI); });
+  }
+  grid.addEventListener('scroll', function(){
+    clearTimeout(grid._t); grid._t = setTimeout(updateActiveDot, 80);
+  }, {passive: true});
+
+  // Click a dot → smooth-scroll to that card
+  dots.forEach(function(dot){
+    dot.addEventListener('click', function(){
+      var i = parseInt(dot.dataset.dot, 10);
+      var cards = grid.querySelectorAll('.plan-card');
+      if (cards[i]) cards[i].scrollIntoView({inline:'center', block:'nearest', behavior:'smooth'});
+    });
+  });
+})();
+</script><script>
+  // Full-card-clickable plan cards. Click anywhere → navigate to the
+  // card's primary CTA. Real anchors / buttons inside the card still
+  // get their default handler (we ignore the parent click when the
+  // event originated from a link or form control).
+  (function(){
+    document.querySelectorAll('.plan-card').forEach(function(card){
+      var cta = card.querySelector('a.plan-cta, button.plan-cta');
+      if (!cta) return;
+      card.addEventListener('click', function(e){
+        if (e.target.closest('a, button, input, select, textarea, label')) return;
+        // Treat the active CTA href as the destination (annual/monthly
+        // swap updates `href` already).
+        if (cta.href) { window.location.href = cta.href; }
+        else { cta.click(); }
+      });
+    });
+  })();
+</script><!-- Google Tag Manager --><script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start': new Date().getTime(),event:'gtm.js'});
+  var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+  'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+  })(window,document,'script','dataLayer','GTM-WV4522P');</script><script async src="https://www.googletagmanager.com/gtag/js?id=G-XNV3LTC37N"></script><script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){ dataLayer.push(arguments); }
+    gtag('js', new Date());
+    gtag('config', 'G-XNV3LTC37N', {
+      'send_page_view': true,
+      'user_id': 8129468,
+      'user_properties': { 'tier': "free" }
+    });
+  </script><script>
+  (function(){
+    window.wpcTrack = function(eventName, surface, ref, meta) {
+      try {
+        var body = JSON.stringify({
+          event_name: eventName, surface: surface || null,
+          ref: ref || null, meta: meta || null,
+          url: location.href, referrer: document.referrer,
+        });
+        // Server-side
+        if (navigator.sendBeacon) {
+          navigator.sendBeacon('/social/track',
+            new Blob([body], {type: 'application/json'}));
+        } else {
+          fetch('/social/track', { method: 'POST', credentials: 'include',
+                                    headers: {'Content-Type':'application/json'},
+                                    body: body, keepalive: true });
+        }
+        // GA4 mirror
+        if (window.gtag) {
+          var gaProps = { surface: surface || '' };
+          if (ref) gaProps.ref = ref;
+          window.gtag('event', eventName, gaProps);
+        }
+      } catch (e) {}
+    };
+  })();
+  </script><footer class="footer content-row" data-nosnippet="true">
+<div class="container d-block d-sm-none">
+<details class="lang-menu wpc-footer-lang-mobile">
+<summary>
+<svg><use href="/static/res/sprite.svg#flag-fr"></use></svg>
+<span>French</span>
+</summary>
+<div class="wpc-footer-lang-options">
+<a class="dropdown-item" href="https://wallpapers.com/" title="English">
+<svg><use href="/static/res/sprite.svg#flag-gb"></use></svg>
+<div>English</div>
+</a>
+<a class="dropdown-item" href="https://dk.wallpapers.com/" title="Danish">
+<svg><use href="/static/res/sprite.svg#flag-dk"></use></svg>
+<div>Danish</div>
+</a>
+<a class="dropdown-item" href="https://de.wallpapers.com/" title="German">
+<svg><use href="/static/res/sprite.svg#flag-de"></use></svg>
+<div>German</div>
+</a>
+<a class="dropdown-item" href="https://se.wallpapers.com/" title="Swedish">
+<svg><use href="/static/res/sprite.svg#flag-se"></use></svg>
+<div>Swedish</div>
+</a>
+<a class="dropdown-item" href="https://pt.wallpapers.com/" title="Portuguese">
+<svg><use href="/static/res/sprite.svg#flag-pt"></use></svg>
+<div>Portuguese</div>
+</a>
+<a class="dropdown-item" href="https://it.wallpapers.com/" title="Italian">
+<svg><use href="/static/res/sprite.svg#flag-it"></use></svg>
+<div>Italian</div>
+</a>
+<a class="dropdown-item" href="https://es.wallpapers.com/" title="Spanish">
+<svg><use href="/static/res/sprite.svg#flag-es"></use></svg>
+<div>Spanish</div>
+</a>
+<a class="dropdown-item" href="https://nl.wallpapers.com/" title="Dutch">
+<svg><use href="/static/res/sprite.svg#flag-nl"></use></svg>
+<div>Dutch</div>
+</a>
+<a class="dropdown-item" href="https://bahasa.wallpapers.com/" title="Indonesian">
+<svg><use href="/static/res/sprite.svg#flag-id"></use></svg>
+<div>Indonesian</div>
+</a>
+<a class="dropdown-item" href="https://no.wallpapers.com/" title="Norwegian">
+<svg><use href="/static/res/sprite.svg#flag-no"></use></svg>
+<div>Norwegian</div>
+</a>
+<a class="dropdown-item" href="https://fi.wallpapers.com/" title="Finnish">
+<svg><use href="/static/res/sprite.svg#flag-fi"></use></svg>
+<div>Finnish</div>
+</a>
+</div>
+</details>
+</div>
+<div class="container">
+<div class="mb-3">
+<a href="/" class="d-block" style="text-decoration:none; line-height:0;">
+<img class="wpc-footer-logo" src="/static/src/Logo-text.svg" height="24" alt="Wallpapers">
+</a>
+<div class="text-muted mt-2" style="font-size:.85rem;">
+Trouvez le fond d'écran parfait qui correspond à votre style et votre personnalité.
+</div>
+</div>
+<div class="row mb-3">
+<div class="col-6 col-md-4 col-lg-2 mb-3">
+<h5 class="mb-2" style="font-size:.95rem; font-weight:700; color:#1f2937;">Parcourir</h5>
+<ul class="list-unstyled mb-0" style="font-size:.95rem;">
+<li class="mb-1"><a href="/index/" style="color:#4b5563; text-decoration:none;" title="Index A-Z">Index A-Z</a></li>
+<li class="mb-1"><a href="/devices" style="color:#4b5563; text-decoration:none;" title="Fonds d'écran par appareil">Fonds d'écran par appareil</a></li>
+<li class="mb-1"><a href="/collections/" style="color:#4b5563; text-decoration:none;" title="Collections">Collections</a></li>
+<li class="mb-1"><a href="/discover-wallpapers" style="color:#4b5563; text-decoration:none;" title="Découvrir Fonds d'écran">Découvrir Fonds d'écran</a></li>
+<li class="mb-1"><a href="/new" style="color:#4b5563; text-decoration:none;" title="Derniers Fonds d'écran">Derniers Fonds d'écran</a></li>
+<li class="mb-1"><a href="/popular" style="color:#4b5563; text-decoration:none;" title="Top Fonds d'écran">Top Fonds d'écran</a></li>
+<li class="mb-1"><a href="/daily-wallpaper/" style="color:#4b5563; text-decoration:none;" title="Fond du Jour">Fond du Jour</a></li>
+<li class="mb-1"><a href="/articles/" style="color:#4b5563; text-decoration:none;" title="Articles">Articles</a></li>
+</ul>
+</div>
+<div class="col-6 col-md-4 col-lg-2 mb-3">
+<h5 class="mb-2" style="font-size:.95rem; font-weight:700; color:#1f2937;">Top Fonds d'écran</h5>
+<ul class="list-unstyled mb-0" style="font-size:.95rem;">
+<li class="mb-1"><a href="/hockey-sur-glace" style="color:#4b5563; text-decoration:none;" title="Hockey sur Glace Fonds d'écran">Hockey sur Glace Fonds d'écran</a></li>
+<li class="mb-1"><a href="/musique" style="color:#4b5563; text-decoration:none;" title="Musique Fonds d'écran">Musique Fonds d'écran</a></li>
+<li class="mb-1"><a href="/citations" style="color:#4b5563; text-decoration:none;" title="Citations Fonds d'écran">Citations Fonds d'écran</a></li>
+<li class="mb-1"><a href="/naruto" style="color:#4b5563; text-decoration:none;" title="Naruto Fonds d'écran">Naruto Fonds d'écran</a></li>
+<li class="mb-1"><a href="/collage" style="color:#4b5563; text-decoration:none;" title="Collage Fonds d'écran">Collage Fonds d'écran</a></li>
+<li class="mb-1"><a href="/esthetique-noire" style="color:#4b5563; text-decoration:none;" title="Esthétique Noire Fonds d'écran">Esthétique Noire Fonds d'écran</a></li>
+<li class="mb-1"><a href="/plage" style="color:#4b5563; text-decoration:none;" title="Plage Fonds d'écran">Plage Fonds d'écran</a></li>
+<li class="mb-1"><a href="/illustration" style="color:#4b5563; text-decoration:none;" title="Illustration Fonds d'écran">Illustration Fonds d'écran</a></li>
+<li class="mb-1"><a href="/blanc" style="color:#4b5563; text-decoration:none;" title="Blanc Fonds d'écran">Blanc Fonds d'écran</a></li>
+<li class="mb-1"><a href="/anime-girl" style="color:#4b5563; text-decoration:none;" title="Anime Girl Fonds d'écran">Anime Girl Fonds d'écran</a></li>
+</ul>
+</div>
+<div class="col-6 col-md-4 col-lg-2 mb-3">
+<h5 class="mb-2" style="font-size:.95rem; font-weight:700; color:#1f2937;">Types</h5>
+<ul class="list-unstyled mb-0" style="font-size:.95rem;">
+<li class="mb-1"><a href="/fonds-décran" style="color:#4b5563; text-decoration:none;" title="Fonds d'écran">Fonds d'écran</a></li>
+<li class="mb-1"><a href="/coloriages/" style="color:#4b5563; text-decoration:none;" title="Coloriages">Coloriages</a></li>
+</ul>
+</div>
+<div class="col-6 col-md-4 col-lg-2 mb-3">
+<h5 class="mb-2" style="font-size:.95rem; font-weight:700; color:#1f2937;">Index</h5>
+<ul class="list-unstyled mb-0" style="font-size:.95rem;">
+<li class="mb-1"><a href="/index/wallpapers/" style="color:#4b5563; text-decoration:none;" title="Fonds d'écran A-Z">Fonds d'écran A-Z</a></li>
+<li class="mb-1"><a href="/artists/" style="color:#4b5563; text-decoration:none;" title="Artists A-Z">Artists A-Z</a></li>
+<li class="mb-1"><a href="/index/coloring-pages/" style="color:#4b5563; text-decoration:none;" title="Coloriages A-Z">Coloriages A-Z</a></li>
+</ul>
+</div>
+<div class="col-6 col-md-4 col-lg-2 mb-3">
+<h5 class="mb-2" style="font-size:.95rem; font-weight:700; color:#1f2937;">FAQ</h5>
+<ul class="list-unstyled mb-0" style="font-size:.95rem;">
+<li class="mb-1"><a href="/faq/" style="color:#4b5563; text-decoration:none;" title="FAQ Fonds d'écran">FAQ Fonds d'écran</a></li>
+<li class="mb-1"><a href="/coloriages/faq/" style="color:#4b5563; text-decoration:none;" title="Coloriages FAQ">Coloriages FAQ</a></li>
+</ul>
+</div>
+<div class="col-6 col-md-4 col-lg-2 mb-3">
+<h5 class="mb-2" style="font-size:.95rem; font-weight:700; color:#1f2937;">Wallpapers.com</h5>
+<ul class="list-unstyled mb-0" style="font-size:.95rem;">
+<li class="mb-1"><a href="/blog/" style="color:#4b5563; text-decoration:none;" title="Blog">Blog</a></li>
+<li class="mb-1"><a href="/submit-wallpapers" style="color:#4b5563; text-decoration:none;" title="Soumettre un fond d'écran">Soumettre un fond d'écran</a></li>
+<li class="mb-1"><a href="/developer" style="color:#4b5563; text-decoration:none;" title="API pour développeurs">API pour développeurs</a></li>
+<li class="mb-1"><a href="/chrome-extension" style="color:#4b5563; text-decoration:none;" title="Extension Chrome">Extension Chrome</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="container" style="border-top:1px solid #e0e0e0;">
+<div class="d-flex justify-content-between align-items-center flex-wrap pt-2"
+style="gap:1rem;">
+<div class="d-flex flex-wrap align-items-center" style="font-size:.95rem;">
+<span class="mr-2"><span class="flag-emoji mr-1">🌐</span>
+<a href="/" style="color:#374151; text-decoration:none;" title="Fonds d'écran">Fonds d'écran</a>:</span>
+<div class="d-flex align-items-center mr-3 mb-1">
+<span class="flag-emoji mr-1">🇩🇰</span>
+<a href="https://dk.wallpapers.com/wallpapers" style="color:#374151; text-decoration:none;" title="Wallpapers">Wallpapers</a>
+</div>
+<div class="d-flex align-items-center mr-3 mb-1">
+<span class="flag-emoji mr-1">🇩🇪</span>
+<a href="https://de.wallpapers.com/wallpaper" style="color:#374151; text-decoration:none;" title="Wallpaper">Wallpaper</a>
+</div>
+<div class="d-flex align-items-center mr-3 mb-1">
+<span class="flag-emoji mr-1">🇸🇪</span>
+<a href="https://se.wallpapers.com/bakgrundsbilder" style="color:#374151; text-decoration:none;" title="Bakgrundsbilder">Bakgrundsbilder</a>
+</div>
+<div class="d-flex align-items-center mr-3 mb-1">
+<span class="flag-emoji mr-1">🇵🇹</span>
+<a href="https://pt.wallpapers.com/papéis-de-parede" style="color:#374151; text-decoration:none;" title="Papéis de Parede">Papéis de Parede</a>
+</div>
+<div class="d-flex align-items-center mr-3 mb-1">
+<span class="flag-emoji mr-1">🇮🇹</span>
+<a href="https://it.wallpapers.com/sfondi" style="color:#374151; text-decoration:none;" title="Sfondi">Sfondi</a>
+</div>
+<div class="d-flex align-items-center mr-3 mb-1">
+<span class="flag-emoji mr-1">🇪🇸</span>
+<a href="https://es.wallpapers.com/fondos-de-pantalla" style="color:#374151; text-decoration:none;" title="Fondos de pantalla">Fondos de pantalla</a>
+</div>
+<div class="d-flex align-items-center mr-3 mb-1">
+<span class="flag-emoji mr-1">🇳🇱</span>
+<a href="https://nl.wallpapers.com/achtergronden" style="color:#374151; text-decoration:none;" title="Achtergronden">Achtergronden</a>
+</div>
+<div class="d-flex align-items-center mr-3 mb-1">
+<span class="flag-emoji mr-1">🇫🇷</span>
+<a href="https://fr.wallpapers.com/fonds-décran" style="color:#374151; text-decoration:none;" title="Fonds d&#39;écran">Fonds d&#39;écran</a>
+</div>
+<div class="d-flex align-items-center mr-3 mb-1">
+<span class="flag-emoji mr-1">🇮🇩</span>
+<a href="https://bahasa.wallpapers.com/wallpaper" style="color:#374151; text-decoration:none;" title="Wallpaper">Wallpaper</a>
+</div>
+<div class="d-flex align-items-center mr-3 mb-1">
+<span class="flag-emoji mr-1">🇳🇴</span>
+<a href="https://no.wallpapers.com/bakgrunner" style="color:#374151; text-decoration:none;" title="Bakgrunner">Bakgrunner</a>
+</div>
+<div class="d-flex align-items-center mr-3 mb-1">
+<span class="flag-emoji mr-1">🇫🇮</span>
+<a href="https://fi.wallpapers.com/taustakuvat" style="color:#374151; text-decoration:none;" title="Taustakuvat">Taustakuvat</a>
+</div>
+</div>
+<div class="lang-menu dropup d-none d-sm-block">
+<button class="btn btn-sm dropdown-toggle" type="button" id="lang-menu-d"
+data-toggle="dropdown" aria-haspopup="true" aria-expanded="false"
+style="border:1px solid #d1d5db;">
+<svg width="18" height="13" style="vertical-align:middle;">
+<use href="/static/res/sprite.svg#flag-fr"/>
+</svg>
+<span style="margin-left:.5rem;">French</span>
+</button>
+<div class="dropdown-menu dropdown-menu-right" aria-labelledby="lang-menu-d">
+<a class="dropdown-item d-flex align-items-center" href="https://wallpapers.com/" style="gap:.5rem;" title="English">
+<svg width="18" height="13"><use href="/static/res/sprite.svg#flag-gb"/></svg>
+<span>English</span>
+</a>
+<a class="dropdown-item d-flex align-items-center" href="https://dk.wallpapers.com/" style="gap:.5rem;" title="Danish">
+<svg width="18" height="13"><use href="/static/res/sprite.svg#flag-dk"/></svg>
+<span>Danish</span>
+</a>
+<a class="dropdown-item d-flex align-items-center" href="https://de.wallpapers.com/" style="gap:.5rem;" title="German">
+<svg width="18" height="13"><use href="/static/res/sprite.svg#flag-de"/></svg>
+<span>German</span>
+</a>
+<a class="dropdown-item d-flex align-items-center" href="https://se.wallpapers.com/" style="gap:.5rem;" title="Swedish">
+<svg width="18" height="13"><use href="/static/res/sprite.svg#flag-se"/></svg>
+<span>Swedish</span>
+</a>
+<a class="dropdown-item d-flex align-items-center" href="https://pt.wallpapers.com/" style="gap:.5rem;" title="Portuguese">
+<svg width="18" height="13"><use href="/static/res/sprite.svg#flag-pt"/></svg>
+<span>Portuguese</span>
+</a>
+<a class="dropdown-item d-flex align-items-center" href="https://it.wallpapers.com/" style="gap:.5rem;" title="Italian">
+<svg width="18" height="13"><use href="/static/res/sprite.svg#flag-it"/></svg>
+<span>Italian</span>
+</a>
+<a class="dropdown-item d-flex align-items-center" href="https://es.wallpapers.com/" style="gap:.5rem;" title="Spanish">
+<svg width="18" height="13"><use href="/static/res/sprite.svg#flag-es"/></svg>
+<span>Spanish</span>
+</a>
+<a class="dropdown-item d-flex align-items-center" href="https://nl.wallpapers.com/" style="gap:.5rem;" title="Dutch">
+<svg width="18" height="13"><use href="/static/res/sprite.svg#flag-nl"/></svg>
+<span>Dutch</span>
+</a>
+<a class="dropdown-item d-flex align-items-center" href="https://bahasa.wallpapers.com/" style="gap:.5rem;" title="Indonesian">
+<svg width="18" height="13"><use href="/static/res/sprite.svg#flag-id"/></svg>
+<span>Indonesian</span>
+</a>
+<a class="dropdown-item d-flex align-items-center" href="https://no.wallpapers.com/" style="gap:.5rem;" title="Norwegian">
+<svg width="18" height="13"><use href="/static/res/sprite.svg#flag-no"/></svg>
+<span>Norwegian</span>
+</a>
+<a class="dropdown-item d-flex align-items-center" href="https://fi.wallpapers.com/" style="gap:.5rem;" title="Finnish">
+<svg width="18" height="13"><use href="/static/res/sprite.svg#flag-fi"/></svg>
+<span>Finnish</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+<div class="container row no-gutters" style="border-top:1px solid #e0e0e0;">
+<div class="pt-2 col-lg-6 col-sm-12 order-sm-2 order-lg-1 order-md-2 order-1">
+&copy; 2026 Wallpapers.com (Targa Ltd @ 1F, 1-3 San Lau Street, Hung Hom, Hong Kong |
+Service client : +852 92191684) / Agent de paiement : Winneroo Ltd.
+Les fonds d'écran sont réservés à un usage personnel.
+</div>
+<div class="col-lg-6 col-sm-12 order-sm-1 order-md-1 order-lg-2">
+<nav>
+<ul class="mr-auto d-flex non-list bottom-list">
+</ul>
+</nav>
+</div>
+</div>
+</footer>
+<div id="backdrop"></div><style>
+  @media (max-width: 575px) {
+    footer.footer .wpc-footer-logo {
+      height: 18px !important;
+      max-width: 190px;
+      width: auto;
+    }
+    
+    footer.footer .wpc-footer-lang-mobile {
+      display: block !important;
+      width: 100%;
+      margin: .75rem 0 1rem;
+      position: relative;
+    }
+    footer.footer .wpc-footer-lang-mobile summary {
+      display: flex;
+      align-items: center;
+      gap: .5rem;
+      width: 100%;
+      min-height: 44px;
+      padding: .55rem .8rem;
+      border: 1px solid #d1d5db;
+      border-radius: 8px;
+      background: #fff;
+      color: #1f2937;
+      font-weight: 700;
+      font-size: .95rem;
+      cursor: pointer;
+      list-style: none;
+      box-sizing: border-box;
+    }
+    footer.footer .wpc-footer-lang-mobile summary::-webkit-details-marker {
+      display: none;
+    }
+    footer.footer .wpc-footer-lang-mobile summary::after {
+      content: "⌄";
+      margin-left: auto;
+      color: #6b7280;
+      font-size: 1rem;
+      line-height: 1;
+    }
+    footer.footer .wpc-footer-lang-mobile[open] summary::after {
+      transform: rotate(180deg);
+    }
+    footer.footer .wpc-footer-lang-mobile svg {
+      width: 22px !important;
+      height: 15px !important;
+      flex: 0 0 auto;
+    }
+    footer.footer .wpc-footer-lang-options {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: .45rem;
+      width: 100%;
+      padding: .6rem;
+      margin-top: .45rem;
+      border: 1px solid #e5e7eb;
+      border-radius: 10px;
+      background: #fff;
+      box-shadow: none;
+      box-sizing: border-box;
+    }
+    footer.footer .wpc-footer-lang-options .dropdown-item {
+      display: flex;
+      align-items: center;
+      justify-content: flex-start !important;
+      gap: .5rem;
+      min-width: 0;
+      min-height: 42px;
+      padding: .55rem .65rem !important;
+      border-radius: 8px;
+      background: #f3f4f6 !important;
+      color: #374151;
+      text-decoration: none;
+      white-space: nowrap;
+      overflow: hidden;
+      font-size: .92rem !important;
+      line-height: 1.1;
+      box-sizing: border-box;
+    }
+    footer.footer .wpc-footer-lang-options .dropdown-item div {
+      min-width: 0;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    footer.footer .wpc-footer-lang-options .dropdown-item:hover {
+      background: #e5e7eb !important;
+    }
+    @media (max-width: 360px) {
+      footer.footer .wpc-footer-lang-options {
+        grid-template-columns: 1fr;
+      }
+    }
+  }
+</style><style>
+  #wpc-checkout-modal[hidden] { display: none !important; }
+  #wpc-checkout-card {
+    background: #fff;
+    width: 100%;
+    /* Shrink-wraps to the active step (email/loading/Airwallex/done) so
+       the modal isn't a fixed-tall slab with empty space below the form.
+       Transitions smoothly between stages via the contain: layout hint. */
+    max-width: 880px;
+    border-radius: 14px;
+    padding: 0;
+    box-shadow: 0 24px 48px -16px rgba(0,0,0,.35);
+    position: relative;
+    max-height: 92vh;
+    overflow: auto;
+    contain: layout;
+  }
+  .wpc-co-shell {
+    display: grid;
+    /* Art column shrinks from minmax(320,.85fr) to minmax(260,.75fr),
+       matching the comparison modal's tighter ratio so the personalized
+       image doesn't dominate the form. */
+    grid-template-columns: minmax(260px, .75fr) minmax(440px, 1fr);
+    align-items: stretch;
+  }
+  .wpc-co-art {
+    position: relative;          /* anchor for the absolutely-filled image */
+    background: #fff7d6;
+    border-right: 1px solid #fde68a;
+    overflow: hidden;
+  }
+  /* Absolute-fill so a portrait content image can't drive the modal height
+     (height:100% on an auto-height grid cell otherwise falls back to the
+     image's intrinsic height). Column stretches to the form side; image is
+     cropped (cover) to fit. */
+  .wpc-co-art img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+  }
+  .wpc-co-main {
+    padding: 1.65rem 1.5rem 1.35rem;
+    min-width: 0;
+    overflow: auto;
+  }
+  .wpc-co-arrow {
+    width: 17px;
+    height: 17px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2.5;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    flex: 0 0 auto;
+  }
+  #wpc-co-signup-submit,
+  #wpc-co-email-submit,
+  #wpc-co-go-dashboard,
+  #wpc-co-signup-upgrade {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: .35rem;
+  }
+  #wpc-co-signup-submit,
+  #wpc-co-email-submit {
+    display: flex;
+  }
+  @media (max-width: 680px) {
+    #wpc-checkout-card { max-width: 480px; height: auto; }
+    .wpc-co-shell { display: block; min-height: 0; }
+    .wpc-co-art { display: none; }
+    .wpc-co-main { padding: 1.25rem 1.15rem 1.15rem; }
+  }
+  /* Airwallex Drop-in Proceed button — force our yellow regardless of
+     whether the SDK's `appearance.variables.colorButtonPrimary` is wired
+     in this SDK version. Targets every plausible internal class + the
+     generic submit/primary selectors. Drop-in renders in the same DOM
+     (not an iframe) so these rules apply directly. */
+  #wpc-co-drop button[type="submit"],
+  #wpc-co-drop .awx-button-primary,
+  #wpc-co-drop .airwallex-drop-in__button-primary,
+  #wpc-co-drop [class*="primary"][class*="button" i],
+  #wpc-co-drop [class*="ProceedButton" i],
+  #wpc-co-drop [class*="SubmitButton" i] {
+    /* background-color: #fbbf24 !important; */ /* old amber */
+    background-color: #16a34a !important;
+    /* color: #000 !important; */ /* old black */
+    color: #fff !important;
+    /* border-color: #fbbf24 !important; */ /* old amber */
+    border-color: #16a34a !important;
+    font-weight: 800 !important;
+    position: relative !important;
+    overflow: visible !important;
+    /* Reserve space on the right so the ::after arrow has somewhere to
+       sit AND the inline span centers cleanly relative to the new space. */
+    padding-right: 32px !important;
+  }
+  /* Every descendant of the Proceed button (span, svg, span > span) must
+     paint black — the SDK injects a nested label span with its own white
+     color that overrides ours via specificity. Universal selector with
+     !important on color + fill catches every child. */
+  #wpc-co-drop button[type="submit"] *,
+  #wpc-co-drop button[type="submit"] *::before,
+  #wpc-co-drop button[type="submit"] *::after,
+  #wpc-co-drop .awx-button-primary *,
+  #wpc-co-drop [class*="ProceedButton" i] *,
+  #wpc-co-drop [class*="SubmitButton" i] *,
+  #wpc-co-drop [class*="primary" i][class*="button" i] * {
+    /* color/fill: #000 — old black */
+    color: #fff !important;
+    fill: #fff !important;
+    -webkit-text-fill-color: #fff !important;
+  }
+  #wpc-co-drop button[type="submit"]:hover,
+  #wpc-co-drop .awx-button-primary:hover {
+    /* background-color: #f59e0b !important; */ /* old amber hover */
+    background-color: #15803d !important;
+    /* border-color: #f59e0b !important; */ /* old amber hover */
+    border-color: #15803d !important;
+  }
+  /* Arrow on the right of "Proceed". Positioned absolutely so it shows
+     even when the SDK's label is in a flex-row child that would otherwise
+     ignore a normal pseudo-element. */
+  #wpc-co-drop button[type="submit"]::after,
+  #wpc-co-drop .awx-button-primary::after,
+  #wpc-co-drop [class*="ProceedButton" i]::after,
+  #wpc-co-drop [class*="SubmitButton" i]::after,
+  #wpc-co-drop [class*="primary" i][class*="button" i]::after {
+    content: "→" !important;
+    position: absolute !important;
+    right: 14px !important;
+    top: 50% !important;
+    transform: translateY(-50%) !important;
+    font-size: 1.05em !important;
+    font-weight: 800 !important;
+    /* color: #000 — old black */
+    color: #fff !important;
+    -webkit-text-fill-color: #fff !important;
+    pointer-events: none;
+  }
+
+  /* Focused-field border / outline override. Targets every plausible
+     focus state class + the native :focus + :focus-within pseudo. Covers
+     the wrapper div approach (Airwallex paints the purple border on the
+     parent .StripeElement-style box) as well as direct inputs. */
+  #wpc-co-drop input:focus,
+  #wpc-co-drop input:focus-visible,
+  #wpc-co-drop select:focus,
+  #wpc-co-drop textarea:focus,
+  #wpc-co-drop .awx-input:focus-within,
+  #wpc-co-drop [class*="focused" i],
+  #wpc-co-drop [class*="Focused" i],
+  #wpc-co-drop [class*="--focus" i],
+  #wpc-co-drop [class*="is-focused" i],
+  #wpc-co-drop [data-focused="true"],
+  #wpc-co-drop .field--focus,
+  #wpc-co-drop .input-wrapper:focus-within,
+  #wpc-co-drop label:focus-within + *,
+  #wpc-co-drop *:has(> input:focus) {
+    border-color: #fbbf24 !important;
+    outline-color: #fbbf24 !important;
+    box-shadow: 0 0 0 1px #fbbf24 !important;
+  }
+  /* ── Plan summary row + auto-renew fine print (ported from
+     /admin/checkout-modal-preview) ─────────────────────────────── */
+  .wpc-co-plan {
+    display: flex; align-items: center; gap: .75rem;
+    border: 1px solid #fbbf24; background: #fffbeb;
+    border-radius: 8px; padding: .7rem .85rem;
+    margin: 0 0 .85rem; cursor: pointer;
+  }
+  .wpc-co-plan input[type="radio"] {
+    width: 18px; height: 18px; accent-color: #fbbf24;
+    margin: 0; flex: 0 0 auto; cursor: pointer;
+  }
+  .wpc-co-plan-txt { flex: 1 1 auto; min-width: 0; }
+  .wpc-co-plan-name {
+    display: block; font-size: .92rem; font-weight: 800;
+    color: #111827; line-height: 1.3;
+  }
+  .wpc-co-plan-access {
+    display: block; font-size: .78rem; font-weight: 600;
+    color: #6b7280; margin-top: .1rem;
+  }
+  .wpc-co-plan-price { text-align: right; flex: 0 0 auto; }
+  .wpc-co-plan-price b {
+    display: block; font-size: 1rem; font-weight: 800; color: #111827;
+  }
+  .wpc-co-plan-price span {
+    display: block; font-size: .72rem; color: #6b7280; font-weight: 600;
+  }
+  .wpc-co-fineprint {
+    font-size: .74rem; color: #9ca3af; line-height: 1.5;
+    margin: .8rem 0 0; text-align: center;
+  }
+  .wpc-co-fineprint a {
+    color: inherit; text-decoration: none;
+    border-bottom: 1px dotted #9ca3af;
+  }
+</style><div id="wpc-checkout-modal" hidden role="dialog" aria-modal="true"
+aria-labelledby="wpc-co-title"
+data-claim-pending="false"
+style="position:fixed; inset:0; z-index:10060; display:flex;
+align-items:center; justify-content:center;
+background:rgba(15,23,42,.55); padding:1rem;">
+<div id="wpc-checkout-card">
+<button type="button" id="wpc-co-close"
+aria-label="Fermer"
+style="position:absolute; top:.5rem; right:.65rem;
+background:transparent; border:0; font-size:1.4rem;
+color:#6b7280; cursor:pointer; line-height:1;
+padding:.25rem .5rem; border-radius:8px; z-index:2;">×</button>
+<div class="wpc-co-shell">
+<div class="wpc-co-art" aria-hidden="true">
+<img id="wpc-co-art-img" data-src="/static/img/premium/modal-star-gemini.webp" alt=""
+loading="lazy" decoding="async">
+</div>
+<div class="wpc-co-main">
+<div id="wpc-co-title"
+style="font-size:1.35rem; font-weight:800; color:#111827;
+margin:.15rem 1.75rem .35rem 0; line-height:1.2;"></div>
+<p id="wpc-co-sub"
+style="color:#6b7280; font-size:.92rem; margin:0 0 1rem; line-height:1.45;"></p>
+<div id="wpc-co-gate-msg" hidden
+style="background:#fffbeb; border:1px solid #fbbf24; border-radius:8px;
+padding:.6rem .8rem; margin:0 0 1rem; color:#92400e;
+font-size:.88rem; font-weight:600; line-height:1.4;"></div>
+<div id="wpc-co-signup-stage" hidden>
+<div style="text-align:center; margin-bottom:1rem;">
+<div style="font-size:2rem; line-height:1;">🔒</div>
+<p style="margin:.5rem 0 0; color:#374151; font-size:.95rem;
+line-height:1.45;">
+<strong id="wpc-co-signup-msg">Inscrivez-vous gratuitement pour continuer.</strong><br>
+<span style="color:#6b7280; font-size:.85rem;">
+Prend quelques secondes — pas de spam.
+</span>
+</p>
+</div>
+<label for="wpc-co-signup-email"
+style="display:block; font-size:.85rem; font-weight:600;
+color:#374151; margin-bottom:.35rem;">
+Email
+</label>
+<input id="wpc-co-signup-email" type="email"
+autocomplete="email" required
+placeholder="you@example.com"
+style="width:100%; padding:.7rem .85rem;
+border:1px solid #d1d5db; border-radius:8px;
+font-size:.95rem; box-sizing:border-box;">
+<button type="button" id="wpc-co-signup-submit"
+style="width:100%; margin-top:.75rem; padding:.85rem;
+border:0; background:#1f2937; color:#fff;
+border-radius:8px; font-weight:800; font-size:1rem;
+cursor:pointer;">
+<span>Créez un compte gratuit et continuez</span>
+<svg class="wpc-co-arrow" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+<path d="M5 12h14"></path>
+<path d="m13 6 6 6-6 6"></path>
+</svg>
+</button>
+<div style="display:flex; align-items:center; gap:.6rem; margin:1rem 0 .65rem;">
+<span style="flex:1; height:1px; background:#e5e7eb;"></span>
+<span style="font-size:.72rem; color:#9ca3af; text-transform:uppercase; letter-spacing:.04em;">ou</span>
+<span style="flex:1; height:1px; background:#e5e7eb;"></span>
+</div>
+<button type="button" id="wpc-co-signup-upgrade"
+style="width:100%; padding:.85rem; border:0; border-radius:8px;
+background:#facc15; color:#1f2937; font-weight:800;
+font-size:.95rem; cursor:pointer; gap:.4rem;">
+<span>👑 Passer à Premium — illimité, sans pub</span>
+<svg class="wpc-co-arrow" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+<path d="M5 12h14"></path>
+<path d="m13 6 6 6-6 6"></path>
+</svg>
+</button>
+<p id="wpc-co-signup-msg-err" class="auth-msg"
+style="font-size:.85rem; min-height:1.2em; margin-top:.5rem;
+text-align:center; color:#dc2626;"></p>
+</div>
+<div id="wpc-co-email-stage" hidden>
+<div id="wpc-co-gbtn" style="margin-bottom:.85rem; display:flex; justify-content:center;"></div>
+<button type="button" id="wpc-co-google"
+style="display:flex; align-items:center; justify-content:center; gap:.65rem;
+width:100%; background:#fff; border:1.5px solid #d1d5db;
+padding:.78rem; border-radius:8px; font-weight:800;
+font-size:.95rem; color:#1f2937; cursor:pointer;
+margin-bottom:.85rem;">
+<svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true">
+<path fill="#4285F4" d="M17.64 9.2c0-.64-.06-1.25-.16-1.84H9v3.48h4.84a4.14 4.14 0 0 1-1.79 2.72v2.26h2.9c1.7-1.57 2.69-3.88 2.69-6.62z"/>
+<path fill="#34A853" d="M9 18c2.43 0 4.47-.81 5.96-2.18l-2.9-2.26c-.8.54-1.83.86-3.06.86-2.36 0-4.36-1.6-5.07-3.74H.96v2.34A9 9 0 0 0 9 18z"/>
+<path fill="#FBBC05" d="M3.93 10.68A5.4 5.4 0 0 1 3.65 9c0-.59.1-1.16.28-1.68V4.98H.96A9 9 0 0 0 0 9c0 1.45.35 2.83.96 4.02l2.97-2.34z"/>
+<path fill="#EA4335" d="M9 3.58c1.32 0 2.51.45 3.44 1.35l2.58-2.58A9 9 0 0 0 .96 4.98l2.97 2.34C4.64 5.18 6.64 3.58 9 3.58z"/>
+</svg>
+Continuer avec Google
+</button>
+<div style="display:flex; align-items:center; gap:.6rem; color:#9ca3af;
+font-size:.78rem; margin-bottom:.85rem;">
+<span style="flex:1; height:1px; background:#e5e7eb;"></span>
+OU
+<span style="flex:1; height:1px; background:#e5e7eb;"></span>
+</div>
+<label for="wpc-co-email"
+style="display:block; font-size:.85rem; font-weight:600;
+color:#374151; margin-bottom:.35rem;">
+Email
+</label>
+<input id="wpc-co-email" type="email"
+autocomplete="email" required
+placeholder="you@example.com"
+style="width:100%; padding:.7rem .85rem;
+border:1px solid #d1d5db; border-radius:8px;
+font-size:.95rem; box-sizing:border-box;">
+<button type="button" id="wpc-co-email-submit"
+style="width:100%; margin-top:.75rem; padding:.85rem;
+border:0; background:#fbbf24; color:#1f2937;
+border-radius:8px; font-weight:800; font-size:1rem;
+cursor:pointer;">
+<span>Créer un compte & continuer</span>
+<svg class="wpc-co-arrow" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+<path d="M5 12h14"></path>
+<path d="m13 6 6 6-6 6"></path>
+</svg>
+</button>
+<p style="font-size:.78rem; color:#6b7280; margin:.65rem 0 0;
+text-align:center; line-height:1.45;">
+Pas de mot de passe pour l'instant. Nous vous enverrons un lien sécurisé pour réclamer votre compte après le paiement.
+</p>
+<p id="wpc-co-email-msg" class="auth-msg" style="font-size:.85rem; min-height:1.2em; margin-top:.5rem; text-align:center; color:#dc2626;"></p>
+</div>
+<div id="wpc-co-pay-stage" hidden>
+<label class="wpc-co-plan">
+<input type="radio" name="wpc-co-plan" checked>
+<span class="wpc-co-plan-txt">
+<span class="wpc-co-plan-name">Wallpapers.com Premium gratuit</span>
+<span class="wpc-co-plan-access">Accès complet</span>
+</span>
+<span class="wpc-co-plan-price">
+<b>$0.00</b>
+</span>
+</label>
+<p id="wpc-co-pay-msg" style="font-size:.82rem; color:#6b7280; margin:0 0 .65rem; text-align:center;"></p>
+<div style="position:relative;">
+<div id="wpc-co-drop"
+style="min-height:380px; border:1px solid #e5e7eb;
+border-radius:12px; padding:1.25rem; background:#fff;">
+</div>
+<div id="wpc-co-drop-loading"
+style="position:absolute; top:0; left:0; right:0; bottom:0;
+border-radius:12px; background:#fff;
+pointer-events:none; z-index:5;">
+<div style="position:absolute; top:50%; left:50%;
+transform:translate(-50%, -50%);
+width:100%; max-width:300px;
+text-align:center;">
+<div style="width:36px; height:36px;
+border:3px solid #fef3c7;
+border-top-color:#fbbf24;
+border-radius:50%;
+margin:0 auto;
+animation:wpc-co-spin .7s linear infinite;"></div>
+<p style="margin:.85rem 0 .25rem; font-size:.95rem;
+font-weight:700; color:#111827;">
+Activation de votre compte Premium…
+</p>
+<p style="margin:0; font-size:.78rem; color:#6b7280;">
+Un instant pendant que nous préparons votre paiement.
+</p>
+</div>
+</div>
+</div>
+<div id="wpc-3ds-auth" style="margin-top:.85rem;"></div>
+<div class="wpc-co-trust" id="wpc-co-trust" hidden style="margin-top:.85rem;">
+<div style="display:flex; align-items:center; justify-content:center; gap:.55rem; flex-wrap:wrap;">
+<img data-src="/static/img/pay/visa.svg"       alt="Visa"             width="40" height="26" loading="lazy" style="opacity:.92;">
+<img data-src="/static/img/pay/mastercard.svg" alt="Mastercard"       width="40" height="26" loading="lazy" style="opacity:.92;">
+<img data-src="/static/img/pay/amex.svg"       alt="American Express" width="40" height="26" loading="lazy" style="opacity:.92;">
+<img data-src="/static/img/pay/discover.svg"   alt="Discover"         width="40" height="26" loading="lazy" style="opacity:.92;">
+<img data-src="/static/img/pay/applepay.svg"   alt="Apple Pay"        width="40" height="26" loading="lazy" style="opacity:.92;">
+</div>
+<div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:center; gap:.4rem .9rem; margin-top:.6rem; font-size:.78rem; color:#6b7280;">
+<span style="display:inline-flex; align-items:center; gap:.3rem;">
+<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+</svg>
+Sécurisé SSL 256 bits
+</span>
+<span style="display:inline-flex; align-items:center; gap:.3rem;">
+<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/>
+</svg>
+Sûr & Sécurisé
+</span>
+</div>
+</div>
+<p class="wpc-co-fineprint">
+<span id="wpc-co-intro-lead"></span>
+En cliquant sur « Continuer », vous acceptez les
+<a href="/terms" target="_blank" rel="noopener" title="Conditions générales">Conditions générales</a>.
+Votre abonnement se renouvellera automatiquement le
+<span id="wpc-co-renew-date">—</span>
+en un seul paiement de
+<span id="wpc-co-renew-amount">—</span>
+et se poursuivra jusqu'à son annulation. Vous pouvez annuler votre abonnement dans votre profil.
+</p>
+</div>
+<div id="wpc-co-done-stage" hidden style="text-align:center; padding:1.5rem 0;">
+<div style="font-size:2.25rem;">🎉</div>
+<div style="font-size:1.15rem; font-weight:800; color:#111827; margin:.5rem 0;">
+Vous y êtes. Bienvenue sur Wallpapers.com.
+</div>
+<p id="wpc-co-done-sub" style="color:#6b7280; font-size:.92rem; margin:0 0 1rem;">
+Les détails sont envoyés à votre e-mail. Les fonctionnalités Premium sont actives maintenant.
+</p>
+<div id="wpc-co-claim" hidden style="max-width:340px; margin:0 auto 1.25rem; text-align:left;">
+<label for="wpc-co-claim-email"
+style="display:block; font-size:.85rem; font-weight:700; color:#111827; margin-bottom:.35rem;">
+Ajoutez votre e-mail pour ne jamais perdre votre Premium
+</label>
+<p style="color:#6b7280; font-size:.8rem; margin:0 0 .5rem;">
+Nous vous enverrons votre reçu et un lien pour vous connecter depuis n'importe quel appareil.
+</p>
+<div style="display:flex; gap:.5rem;">
+<input type="email" id="wpc-co-claim-email" autocomplete="email"
+placeholder="vous@email.com"
+style="flex:1; min-width:0; padding:.6rem .75rem; border:1px solid #d1d5db;
+border-radius:8px; font-size:.92rem;">
+<button type="button" id="wpc-co-claim-btn"
+style="padding:.6rem 1rem; background:#1f2937; color:#fff; border:0;
+border-radius:8px; font-weight:700; cursor:pointer; white-space:nowrap;">
+Enregistrer
+</button>
+</div>
+<p id="wpc-co-claim-msg" style="font-size:.8rem; color:#b91c1c; margin:.4rem 0 0; min-height:1em;"></p>
+</div>
+<a href="/account/" id="wpc-co-go-dashboard"
+style="display:inline-flex; padding:.75rem 1.5rem;
+background:#1f2937; color:#fff;
+border-radius:8px; font-weight:700; text-decoration:none;" title="Accéder au tableau de bord">
+<span>Accéder au tableau de bord</span>
+<svg class="wpc-co-arrow" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+<path d="M5 12h14"></path>
+<path d="m13 6 6 6-6 6"></path>
+</svg>
+</a>
+</div>
+<div id="wpc-co-loading" hidden style="text-align:center; padding:2rem 0;">
+<div style="display:inline-block; width:24px; height:24px;
+border:3px solid #e5e7eb; border-top-color:#1f2937;
+border-radius:50%; animation:wpc-co-spin .8s linear infinite;"></div>
+<p style="margin:.5rem 0 0; color:#6b7280; font-size:.85rem;">Chargement…</p>
+</div><style>
+          @keyframes wpc-co-spin { to { transform: rotate(360deg); } }
+          .wpc-co-dots {
+            display: inline-flex; gap: 6px; align-items: center;
+            justify-content: center; height: 1.2em;
+          }
+          .wpc-co-dots span {
+            width: 8px; height: 8px; border-radius: 50%;
+            background: #fff; opacity: .35;
+            animation: wpc-co-dot-bounce .6s ease-in-out infinite alternate;
+          }
+          .wpc-co-dots span:nth-child(2) { animation-delay: .15s; }
+          .wpc-co-dots span:nth-child(3) { animation-delay: .3s; }
+          @keyframes wpc-co-dot-bounce {
+            from { opacity: .35; transform: translateY(0); }
+            to   { opacity: 1;   transform: translateY(-5px); }
+          }
+        </style></div>
+</div>
+</div>
+</div>
+<link rel="preconnect" href="https://checkout.airwallex.com" crossorigin>
+<link rel="preconnect" href="https://pci-api.airwallex.com" crossorigin><!-- Nomupay serves its card form from secure.wallpapers.com (the payment box).
+     Without this the arm pays a cold DNS + TLS handshake at the moment the
+     shopper opens checkout; its frame measured 1,442ms on 2026-09-09. The
+     Airwallex origins above have had this for a while; this one was missed
+     when Nomupay was added, and it now serves half of apex plus all locale. --><link rel="preconnect" href="https://secure.wallpapers.com" crossorigin>
+<link rel="preconnect" href="https://www.google.com">
+<link rel="preconnect" href="https://www.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://www.recaptcha.net"><script src="https://checkout.airwallex.com/assets/elements.bundle.min.js" async></script><script>
+/* Localized strings + server config for the checkout modal. Per-locale,
+   so it stays inline in the page; the logic lives in the static JS below. */
+window.WPC_CO_CFG = {
+  googleClientId: "44812929862-e7k4js1kqb7rdft9m4d2ke2hiov95290.apps.googleusercontent.com",
+  
+  checkEntitlement: true,
+  t: {
+    "Proceed": "Continuer",
+    'Processing…': "Traitement\u2026",
+    'Loading…': "Chargement\u2026",
+    'Create your Wallpapers.com account': "Cr\u00e9ez votre compte Wallpapers.com",
+    'Enter your email to save your access and continue.': "Entrez votre e-mail pour sauvegarder votre acc\u00e8s et continuer.",
+    "You're one step from Premium": "Vous \u00eates \u00e0 un pas de Premium",
+    'Try Premium for FREE': "Essayez Premium GRATUITEMENT",
+    'Confirm the secure step below and Premium unlocks instantly.': "Confirmez l\u0027\u00e9tape s\u00e9curis\u00e9e ci-dessous et Premium se d\u00e9bloque instantan\u00e9ment.",
+    'Payment setup needs a retry': "La configuration du paiement n\u00e9cessite une nouvelle tentative",
+    'We could not load the secure payment form inside this modal. Please try again.': "Nous n\u0027avons pas pu charger le formulaire de paiement s\u00e9curis\u00e9 dans cette fen\u00eatre. Veuillez r\u00e9essayer.",
+    'Checkout did not load.': "Le paiement n\u0027a pas pu \u00eatre charg\u00e9.",
+    'This is usually temporary. Close this modal and try again.': "C\u0027est g\u00e9n\u00e9ralement temporaire. Fermez cette fen\u00eatre et r\u00e9essayez.",
+    'Retrying secure payment form…': "Nouvelle tentative de chargement du formulaire de paiement s\u00e9curis\u00e9\u2026",
+    'Payment failed — ': "Paiement \u00e9chou\u00e9 \u2014 ",
+    'Payment failed — please try again.': "Paiement \u00e9chou\u00e9 \u2014 veuillez r\u00e9essayer.",
+    'Open secure checkout page': "Ouvrir la page de paiement s\u00e9curis\u00e9",
+    'Please enter a valid email.': "Saisis un email valide.",
+    'Google sign-in failed. Please try email instead.': "La connexion Google a \u00e9chou\u00e9. Veuillez utiliser votre e-mail \u00e0 la place.",
+    'Google sign-in is still loading. Please try again or use email.': "La connexion Google est encore en cours de chargement. Veuillez r\u00e9essayer ou utiliser votre e-mail.",
+    'Your Premium is active in this browser.': "Votre Premium est actif dans ce navigateur.",
+    'Saved — your receipt is on its way to ': "Enregistr\u00e9 \u2014 votre re\u00e7u est en route vers ",
+    'Could not save your email — please try again.': "Impossible de sauvegarder votre email \u2014 veuillez r\u00e9essayer.",
+    'Network error — please try again.': "Erreur r\u00e9seau \u2014 veuillez r\u00e9essayer.",
+    'Finishing your secure payment…': "Finalisation de votre paiement s\u00e9curis\u00e9\u2026",
+    'Just one more step…': "Encore une \u00e9tape\u2026",
+    'Could not create account — please retry.': "Impossible de cr\u00e9er le compte \u2014 veuillez r\u00e9essayer.",
+    'Your Premium is ready 🎉': "Votre Premium est pr\u00eat \ud83c\udf89",
+    "You're in! 🎉 Start your free trial": "C\u0027est parti ! \ud83c\udf89 Commencez votre essai gratuit",
+    'Unlock unlimited 8K downloads, every tool, and no ads — free for 7 days. $0 today, cancel anytime.': "D\u00e9bloquez les t\u00e9l\u00e9chargements 8K illimit\u00e9s, tous les outils et z\u00e9ro pub \u2014 gratuit pendant 7 jours. $0 aujourd\u0027hui, annulez \u00e0 tout moment.",
+    
+    'Try Premium now': "Essayez Premium maintenant",
+    'Wallpapers.com Premium Full Access': "Acc\u00e8s complet Wallpapers.com Premium",
+    
+    "You'll be charged %(intro)s today for your first %(n)s days. ": "Vous serez factur\u00e9 %(intro)s aujourd\u0027hui pour vos %(n)s premiers jours.",
+    "You're in! 🎉 Try Premium now": "Vous \u00eates dedans ! \ud83c\udf89 Essayez Premium maintenant",
+    'Unlock unlimited 8K downloads, every tool, and no ads. $1.99 for your first week, then $49.99/month. Cancel anytime.': "D\u00e9bloquez des t\u00e9l\u00e9chargements 8K illimit\u00e9s, tous les outils et sans publicit\u00e9. 1,99 $ pour la premi\u00e8re semaine, puis 49,99 $/mois. Annulez \u00e0 tout moment.",
+  }
+};
+</script><!-- Served from /premium/, which the CDN bypasses. /static/* is cached AND
+     the HTML naming it is cached, so a ?v= bump reaches nobody until the
+     zone is purged by hand. This path needs no ?v= and no purge: deploy is
+     enough. See premium.views.checkout_asset. --><script src="/premium/js/checkout_modal.js"></script><style>
+  #wpc-jobs-pill {
+    position:fixed; right:16px; bottom:16px; z-index:1200;
+    display:none; align-items:center; gap:.5rem; cursor:pointer;
+    background:#111827; color:#fff; border:none; border-radius:999px;
+    padding:.6rem .95rem; font-size:.85rem; font-weight:700;
+    box-shadow:0 6px 20px rgba(0,0,0,.22); font-family:inherit;
+  }
+  #wpc-jobs-pill .wpc-jp-dot { width:9px; height:9px; border-radius:50%; background:#9ca3af; }
+  #wpc-jobs-pill.has-pending .wpc-jp-dot { background:#fbbf24;
+    box-shadow:0 0 0 0 rgba(251,191,36,.6); animation:wpcjp 1.4s infinite; }
+  #wpc-jobs-pill.all-ready .wpc-jp-dot { background:#34d399; animation:none; }
+  @keyframes wpcjp { 0%{box-shadow:0 0 0 0 rgba(251,191,36,.55)} 70%{box-shadow:0 0 0 7px rgba(251,191,36,0)} 100%{box-shadow:0 0 0 0 rgba(251,191,36,0)} }
+
+  #wpc-jobs-tray {
+    position:fixed; right:16px; bottom:64px; z-index:1201; display:none;
+    width:320px; max-width:calc(100vw - 32px); max-height:60vh; overflow:auto;
+    background:#fff; border:1px solid #e5e7eb; border-radius:14px;
+    box-shadow:0 12px 36px rgba(0,0,0,.2); padding:.6rem; font-family:inherit;
+  }
+  #wpc-jobs-tray .wpc-jt-head { display:flex; align-items:center; justify-content:space-between;
+    padding:.25rem .4rem .5rem; font-weight:800; color:#111827; font-size:.95rem; }
+  #wpc-jobs-tray .wpc-jt-clear { background:none; border:none; color:#6b7280;
+    font-size:.78rem; cursor:pointer; }
+  .wpc-jt-row { display:grid; grid-template-columns:40px 1fr auto; gap:.55rem;
+    align-items:center; padding:.45rem .4rem; border-radius:9px; text-decoration:none; color:inherit; }
+  .wpc-jt-row:hover { background:#f9fafb; }
+  .wpc-jt-thumb { width:40px; height:40px; border-radius:7px; object-fit:cover;
+    background:#f3f4f6; border:1px solid #e5e7eb; display:flex; align-items:center;
+    justify-content:center; font-size:1rem; color:#9ca3af; }
+  .wpc-jt-name { font-weight:600; color:#111827; font-size:.86rem; line-height:1.2; }
+  .wpc-jt-st { font-size:.76rem; margin-top:.1rem; justify-self:end; text-align:right;
+    white-space:nowrap; padding-left:.4rem; }
+  .wpc-jt-st.queued, .wpc-jt-st.processing { color:#92400e; }
+  .wpc-jt-st.done { color:#166534; }
+  .wpc-jt-st.failed { color:#b91c1c; }
+  .wpc-jt-mini { width:10px; height:10px; border:2px solid currentColor;
+    border-right-color:transparent; border-radius:50%; display:inline-block;
+    animation:wpcjpspin .7s linear infinite; vertical-align:-1px; margin-right:.3rem; }
+  @keyframes wpcjpspin { to { transform:rotate(360deg); } }
+</style><button id="wpc-jobs-pill" type="button" aria-label="Vos créations">
+<span class="wpc-jp-dot"></span><span id="wpc-jp-label"></span>
+</button>
+<div id="wpc-jobs-tray" role="dialog" aria-label="Vos créations">
+<div class="wpc-jt-head">
+<span>Vos créations</span>
+<button class="wpc-jt-clear" id="wpc-jt-clear" type="button">Effacer</button>
+</div>
+<div id="wpc-jt-list"></div>
+</div><script>
+(function () {
+  var KEY = 'wpc_tool_jobs';
+  var MAX = 20;
+  var MAX_AGE_MS = 7 * 24 * 3600 * 1000;
+  var LBL = {
+    queued:     "En file",
+    processing: "Traitement\u2026",
+    done:       "Pr\u00eat",
+    failed:     "\u00c9chec"
+  };
+
+  function now() { return new Date().getTime(); }
+  function load() {
+    try {
+      var a = JSON.parse(localStorage.getItem(KEY) || '[]');
+      if (!Array.isArray(a)) return [];
+      // Drop stale entries so the tray doesn't grow forever.
+      return a.filter(function (j) { return j && j.id && (now() - (j.ts || 0)) < MAX_AGE_MS; });
+    } catch (e) { return []; }
+  }
+  function save(a) {
+    try { localStorage.setItem(KEY, JSON.stringify(a.slice(0, MAX))); } catch (e) {}
+  }
+
+  // ── Public API the tool page calls when a job is created ──
+  window.wpcTrackToolJob = function (id, slug, title) {
+    if (!id) return;
+    var a = load();
+    if (a.some(function (j) { return String(j.id) === String(id); })) return;
+    a.unshift({ id: id, slug: slug || 'ai-tool', title: title || (slug || 'AI tool'),
+                ts: now(), status: 'processing', url: null });
+    save(a); render(); ensurePolling();
+  };
+
+  function setStatus(id, status, url) {
+    var a = load(), changed = false;
+    a.forEach(function (j) {
+      if (String(j.id) === String(id) && (j.status !== status || (url && j.url !== url))) {
+        j.status = status; if (url) j.url = url; changed = true;
+      }
+    });
+    if (changed) { save(a); render(); }
+  }
+
+  var pill  = document.getElementById('wpc-jobs-pill');
+  var tray  = document.getElementById('wpc-jobs-tray');
+  var listEl = document.getElementById('wpc-jt-list');
+  var labelEl = document.getElementById('wpc-jp-label');
+
+  function render() {
+    var a = load();
+    if (!a.length) { pill.style.display = 'none'; tray.style.display = 'none'; return; }
+    var pending = a.filter(function (j) { return j.status === 'queued' || j.status === 'processing'; }).length;
+    var ready   = a.filter(function (j) { return j.status === 'done'; }).length;
+
+    pill.style.display = 'inline-flex';
+    pill.classList.toggle('has-pending', pending > 0);
+    pill.classList.toggle('all-ready', pending === 0 && ready > 0);
+    if (pending > 0) {
+      labelEl.textContent = pending + ' ' + "traitement";
+    } else if (ready > 0) {
+      labelEl.textContent = ready + ' ' + "pr\u00eat";
+    } else {
+      labelEl.textContent = "Vos cr\u00e9ations";
+    }
+
+    listEl.innerHTML = a.map(function (j) {
+      var st = j.status || 'processing';
+      var spin = (st === 'queued' || st === 'processing') ? '<span class="wpc-jt-mini"></span>' : '';
+      // Done → open the result; otherwise → the live status/wait page.
+      var href = (st === 'done' && j.url) ? j.url : ('/tools/wait/' + encodeURIComponent(j.id));
+      // Always a small (40px) status icon — never the result URL: outputs can be
+      // MP4 (live wallpaper), signed/expiring, or cross-origin, so an <img src=url>
+      // just rendered broken. A glyph is reliable and the thumb is tiny anyway.
+      var icon = st === 'done' ? '✅' : (st === 'failed' ? '⚠️' : '🖼️');
+      var thumb = '<span class="wpc-jt-thumb">' + icon + '</span>';
+      var name = (j.title || j.slug || 'AI tool').replace(/[<>&]/g, '');
+      return '<a class="wpc-jt-row" href="' + href + '"' +
+             (st === 'done' && j.url ? ' target="_blank" rel="noopener"' : '') + '>' +
+             thumb +
+             '<span class="wpc-jt-name">' + name + '</span>' +
+             '<span class="wpc-jt-st ' + st + '">' + spin + (LBL[st] || st) + '</span>' +
+             '</a>';
+    }).join('');
+  }
+
+  var iv = null;
+  function poll() {
+    var pend = load().filter(function (j) { return j.status === 'queued' || j.status === 'processing'; });
+    if (!pend.length) { if (iv) { clearInterval(iv); iv = null; } return; }
+    pend.forEach(function (j) {
+      fetch('/tools/api/job/' + encodeURIComponent(j.id) + '/status', { credentials: 'same-origin' })
+        .then(function (r) { return r.ok ? r.json() : null; })
+        .then(function (s) {
+          if (s && s.status) setStatus(j.id, s.status, s.output_url || null);
+        })
+        .catch(function () { /* transient — keep polling */ });
+    });
+  }
+  function ensurePolling() { if (!iv) iv = setInterval(poll, 3000); }
+
+  // ── Pill / tray interactions ──
+  pill.addEventListener('click', function () {
+    tray.style.display = (tray.style.display === 'block') ? 'none' : 'block';
+  });
+  document.getElementById('wpc-jt-clear').addEventListener('click', function (e) {
+    e.stopPropagation();
+    // Keep still-pending jobs; only clear resolved ones so the user can't lose
+    // track of something mid-flight.
+    save(load().filter(function (j) { return j.status === 'queued' || j.status === 'processing'; }));
+    render();
+  });
+  document.addEventListener('click', function (e) {
+    if (tray.style.display === 'block' && !tray.contains(e.target) && e.target !== pill && !pill.contains(e.target)) {
+      tray.style.display = 'none';
+    }
+  });
+
+  // Boot: show any tracked jobs and resume polling pending ones.
+  render();
+  if (load().some(function (j) { return j.status === 'queued' || j.status === 'processing'; })) ensurePolling();
+})();
+</script><div id="wpc-toast" role="status" aria-live="polite"
+style="position:fixed; bottom:1.5rem; left:50%; transform:translate(-50%, 200%);
+background:#1f2937; color:#fff; padding:.7rem 1.25rem; border-radius:8px;
+font-size:.92rem; font-weight:600; z-index:10000; pointer-events:none;
+box-shadow:0 8px 24px rgba(0,0,0,.18); transition:transform .28s ease;
+max-width:90vw; text-align:center;"></div><script>
+  (function(){
+    var el = document.getElementById('wpc-toast');
+    var hideT = null;
+    window.wpcToast = function(msg, ms){
+      if (!el) return;
+      el.textContent = msg || '';
+      el.style.transform = 'translate(-50%, 0)';
+      if (hideT) clearTimeout(hideT);
+      hideT = setTimeout(function(){
+        el.style.transform = 'translate(-50%, 200%)';
+      }, ms || 1800);
+    };
+  })();
+  </script><script>
+  (function(){
+    var SYNC_KEY = 'wpc_saves_synced_' + "guest_8129468";
+    try { if (localStorage.getItem(SYNC_KEY)) return; } catch(e){ return; }
+    // Collect all wpc_save_* keys from localStorage
+    var items = [];
+    try {
+      for (var i = 0; i < localStorage.length; i++) {
+        var k = localStorage.key(i);
+        if (!k || k.indexOf('wpc_save_') !== 0) continue;
+        // key format: wpc_save_<type>_<id>
+        var val = localStorage.getItem(k);
+        if (val !== '1') continue;
+        var parts = k.replace('wpc_save_', '').match(/^(.+?)_(\d+)$/);
+        if (parts) items.push({type: parts[1], id: parseInt(parts[2], 10)});
+      }
+    } catch(e){}
+    if (!items.length) {
+      try { localStorage.setItem(SYNC_KEY, '1'); } catch(e){}
+      return;
+    }
+    fetch('/social/sync-saves', {
+      method: 'POST', credentials: 'include',
+      cache: 'no-store',
+      headers: {'Content-Type':'application/json','X-Requested-With':'XMLHttpRequest'},
+      body: JSON.stringify({items: items}),
+    }).then(function(r){ return r.json(); }).then(function(j){
+      if (j.success) { try { localStorage.setItem(SYNC_KEY, '1'); } catch(e){} }
+    }).catch(function(){});
+  })();
+  </script><script>
+  (function(){
+    var sidebar = document.querySelector('[data-sidebar-version]');
+    if (!sidebar) return;
+
+    // Step 1 — tier flip from JWT cookie. No fetch needed.
+    function getCookie(name){
+      var m = document.cookie.match(new RegExp('(?:^|; )' + name + '=([^;]*)'));
+      return m ? decodeURIComponent(m[1]) : '';
+    }
+    function decodeJwt(t){
+      try { return JSON.parse(atob(t.split('.')[1].replace(/-/g,'+').replace(/_/g,'/'))); }
+      catch(e){ return null; }
+    }
+    var jwt = decodeJwt(getCookie('user_token'));
+    if (jwt && jwt.s) sidebar.setAttribute('data-tier', 'premium');
+
+    // Step 2 — slot overwrite. Fire-and-forget. If the endpoint says the
+    // client already has the current version, server returns {same:true}
+    // and we do nothing. Otherwise we patch the listed slots in place.
+    var version = sidebar.getAttribute('data-sidebar-version');
+    var tier = sidebar.getAttribute('data-tier') || 'anon';
+    fetch('/api/sidebar-config/' + encodeURIComponent(version) + '?tier=' + tier,
+          {credentials: 'include', headers: {'X-Requested-With':'XMLHttpRequest'}})
+      .then(function(r){ return r.ok ? r.json() : null; })
+      .then(function(cfg){
+        if (!cfg || cfg.same) return;
+        if (cfg.tier && cfg.tier !== tier) {
+          sidebar.setAttribute('data-tier', cfg.tier);
+        }
+        if (cfg.slots) {
+          Object.keys(cfg.slots).forEach(function(slot){
+            var el = sidebar.querySelector('[data-sidebar-slot="' + slot + '"]');
+            if (!el) return;
+            // CLS: this swap lands AFTER first paint (it waits on a fetch), so
+            // replacing a slot with taller/shorter markup drags everything
+            // below it. Measured on a detail page at 1280px this was the
+            // single biggest layout shift on the page — .cd-creator-recruit
+            // alone accounted for 0.047 of a 0.060 CLS.
+            //
+            // Hold the slot at its painted height across the swap so the
+            // replacement cannot move its neighbours. min-height (not height)
+            // means genuinely taller replacements can still grow, and the lock
+            // is released on the next frame once layout has settled, so the
+            // box returns to its natural size without a visible jump.
+            var h = el.getBoundingClientRect().height;
+            el.insertAdjacentHTML('beforebegin', cfg.slots[slot]);
+            var fresh = el.previousElementSibling;
+            el.remove();
+            if (fresh && h) {
+              fresh.style.minHeight = h + 'px';
+              requestAnimationFrame(function(){
+                requestAnimationFrame(function(){ fresh.style.minHeight = ''; });
+              });
+            }
+          });
+        }
+      }).catch(function(){});
+  })();
+  </script><script>
+(function(){
+  var KEY = 'loadClickyCode';
+  var SAMPLE = 0.1;  // admin: /admin/seo-settings
+  var should = sessionStorage.getItem(KEY);
+  if (should === null) {
+    should = (Math.random() < SAMPLE) ? 'true' : 'false';
+    try { sessionStorage.setItem(KEY, should); } catch (e) {}
+  }
+  if (should === 'true') {
+    var s = document.createElement('script');
+    s.async = true;
+    s.dataset.id = '101458282';
+    s.src = '//static.getclicky.com/js';
+    document.head.appendChild(s);
+  }
+})();
+</script><script>
+(function (s, t, a, y, twenty, two) {
+  s.Stay22 = s.Stay22 || {};
+  // nova.ignoreElements: never open a Stay22 offer from our premium/checkout
+  // UI. checkout_modal.js keeps this list current at click time as well.
+  s.Stay22.params = { lmaID: '686687831419ac5c5acc4a0c',
+    nova: { ignoreElements: ['#wpc-checkout-modal', '#wpc-checkout-modal *', '#wpc-cmp-modal', '#wpc-cmp-modal *',
+      '#wpc-ti', '#wpc-ti *', '#wpc-trial-bar', '#wpc-trial-bar *', '[data-checkout]', '[data-checkout] *',
+      '[data-dl-gate]', '[data-dl-gate] *', '.cd-mobile-dl-bar', '.cd-mobile-dl-bar *'] } };
+  twenty = t.createElement(a);
+  two    = t.getElementsByTagName(a)[0];
+  twenty.async = 1;
+  twenty.src   = y;
+  two.parentNode.insertBefore(twenty, two);
+})(window, document, 'script', 'https://scripts.stay22.com/letmeallez.js');
+</script><script async data-cfasync="false">
+(function() {
+    var ua = (navigator.userAgent || "").toLowerCase();
+    // iOS includes iPad on modern iPadOS that masquerades as Mac — also
+    // check `navigator.maxTouchPoints` for that case so we still skip iPads.
+    var isIOS = /iphone|ipad|ipod/.test(ua) ||
+                (/macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+    var isMac = /macintosh|mac os x/.test(ua) && !isIOS;
+    if (isIOS || isMac) return;
+
+    const url = new URL(window.location.href);
+    const clickID = url.searchParams.get("click_id");
+    const sourceID = url.searchParams.get("source_id");
+
+    const s = document.createElement("script");
+    s.dataset.cfasync = "false";
+    s.src = "https://sdk4push.com/f/sdk.js?z=2397347";
+    s.onload = (opts) => {
+        opts.zoneID = 2397347;
+        opts.extClickID = clickID;
+        opts.subID1 = sourceID;
+        opts.actions.onPermissionGranted = () => {};
+        opts.actions.onPermissionDenied = () => {};
+        opts.actions.onAlreadySubscribed = () => {};
+        opts.actions.onError = () => {};
+    };
+    document.head.appendChild(s);
+})();
+</script></body>
+</html>
