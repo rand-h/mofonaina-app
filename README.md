@@ -14,7 +14,7 @@
 <summary><i>[MG]</i> <b>Malagasy</b></summary>
 <br>
 
-**Mofonaina** dia rindranasan-tranonkala sy finday ahafahana mamaky ny **mofon'aina isan'andro** araka ny fandaharam-pianarana FJKM.  
+**Mofonaina** dia rindranasan-tranonkala sy finday ahafahana mamaky ny **mofon'aina isan'andro**.  
 Ity fampiharana ity dia manolotra endri-javatra maro ahafahana manaraka ny fivavahana sy ny famakiana Baiboly amin'ny fomba mora sy azo antoka.
 
 ### Endri-javatra fototra :
@@ -32,7 +32,7 @@ Ity fampiharana ity dia manolotra endri-javatra maro ahafahana manaraka ny fivav
 <summary><i>[FR]</i> <b>Français</b></summary>
 <br>
 
-**Mofonaina** est une application web et mobile permettant de lire les **mofon'aina du jour** selon le programme officiel de la FJKM.  
+**Mofonaina** est une application web et mobile permettant de lire les **mofon'aina du jour**.  
 Cette application offre de nombreuses fonctionnalités pour suivre la dévotion et la lecture biblique de manière simple et fiable.
 
 ### Fonctionnalités principales :
@@ -50,14 +50,14 @@ Cette application offre de nombreuses fonctionnalités pour suivre la dévotion 
 <summary><i>[EN]</i> <b>English</b></summary>
 <br>
 
-**Mofonaina** is a web and mobile app that lets you read the **daily mofon'aina** according to the official FJKM reading plan.  
+**Mofonaina** is a web and mobile app that lets you read the **daily mofon'aina**.  
 This app provides a rich set of tools to support daily devotion, Bible reading, and spiritual growth.
 
 ### Key Features:
 - <i>Daily Mofon'aina</i>  
 - <i>Annual Mofon'aina program</i>
 - <i>Bible reading</i>
-- <i>FJKM Hymnbook (FFPM, Fihirana Fanampiny, Antema, Tsanta, Solfa)</i>
+- <i>Hymnbook (FFPM, Fihirana Fanampiny, Antema, Tsanta, Solfa)</i>
 - <i>AI-powered verse explanations</i> (experimental)  
 - <i>Available in three languages: Malagasy, French, English</i>
 - <i>and much more...</i>
@@ -76,6 +76,25 @@ This app provides a rich set of tools to support daily devotion, Bible reading, 
 
 <br>
 
-<sub>Dev by Hosea RANDRIANARISOA</sub>
+<sub>Dev by rand-h</sub>
 
 </div>
+
+---
+
+## Guide des Liens Profonds (Deep Links)
+
+L'application Mofonaina supporte l'utilisation de liens profonds (Deep Links) pour rediriger directement les utilisateurs vers des contenus spécifiques (versets, cantiques, confessions de foi) depuis l'extérieur (navigateur, SMS, WhatsApp, etc.). 
+
+Ces liens fonctionnent à la fois sur l'application mobile (ouverture native via Capacitor) et sur la version web.
+
+### Construction des liens
+
+| Contenu Cible | Structure de l'URL | Description & Règles |
+| :--- | :--- | :--- |
+| **Bible** | `/baiboly.html?ref=...` | **Paramètre `ref`** : Remplacer les espaces par des *underscores* (`_`). <br> *Ex: `https://mofonaina-cabea.web.app/baiboly.html?ref=Jaona_3:16`* |
+| **Cantiques** | `/fihirana.html?hira=...` | **Paramètre `hira`** : Supporte `ffpm`, `ff`, `antema`, `tsanta`, `fif`. Remplacer l'espace par un *underscore* (`_`).<br> *Ex: `https://mofonaina-cabea.web.app/fihirana.html?hira=ffpm_12`* |
+| **Confessions de foi** | `/fanekempinoana.html?num=...` | **Paramètres `num` ou `laharana`** : Accepte uniquement les valeurs de `1` à `4`.<br> *Ex: `https://mofonaina-cabea.web.app/fanekempinoana.html?num=2`* |
+
+> **💡 Note importante sur le formatage :**
+> Pour garantir la compatibilité des liens sur toutes les plateformes (notamment les réseaux sociaux), évitez d'utiliser des espaces classiques dans les paramètres. Utilisez toujours le tiret du bas (`_`). L'application se charge de les reformater automatiquement lors de l'ouverture.
