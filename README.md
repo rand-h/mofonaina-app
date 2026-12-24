@@ -149,7 +149,7 @@ Un **playground interactif** est accessible sur [`/docs`](https://bible.reply-mo
 
 ```html
 <iframe
-  src="[https://bible.reply-mofonaina.workers.dev/embed/mofonaina?lang=fr&amp;bg=nature&amp;theme=sombre](https://bible.reply-mofonaina.workers.dev/embed/mofonaina?lang=fr&amp;bg=nature&amp;theme=sombre)"
+  src="https://bible.reply-mofonaina.workers.dev/embed/mofonaina?lang=fr&amp;bg=nature&amp;theme=sombre"
   width="420"
   height="200"
   style="border: none; border-radius: 12px;"
