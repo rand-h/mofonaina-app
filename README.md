@@ -4,7 +4,7 @@
 
 <img src="https://mofonaina-cabea.web.app/assets/img/ico.png" alt="Mofon'aina App Icon" width="200"/>
 
-### [Visiter le site / Visit the website](https://mofonaina-cabea.web.app) &bull; [Play Store](https://play.google.com/store/apps/details?id=app.web.mofonaina_cabea) &bull; [Documentation API](https://<VOTRE_DOMAINE_API>/docs)
+### [Visiter le site / Visit the website](https://mofonaina-cabea.web.app) &bull; [Play Store](https://play.google.com/store/apps/details?id=app.web.mofonaina_cabea) &bull; [Documentation API](https://bible.reply-mofonaina.workers.dev/docs)
 
 </div>
 
@@ -91,7 +91,7 @@ This app provides a rich set of tools to support daily devotion, Bible reading, 
 | :--- | :--- |
 | **Application Web** | [mofonaina-cabea.web.app](https://mofonaina-cabea.web.app) |
 | **Application Android** | [Google Play Store](https://play.google.com/store/apps/details?id=app.web.mofonaina_cabea) |
-| **Documentation & Playground API** | [`https://<VOTRE_DOMAINE_API>/docs`](https://<VOTRE_DOMAINE_API>/docs) |
+| **Documentation & Playground API** | [`https://bible.reply-mofonaina.workers.dev/docs`](https://bible.reply-mofonaina.workers.dev/docs) |
 
 ---
 
@@ -118,7 +118,7 @@ Ces liens fonctionnent à la fois sur l'application mobile (ouverture native via
 
 Une API REST ainsi que des widgets HTML prêts à être intégrés en `<iframe>` sont disponibles pour afficher la Bible, le Mofon'aina du jour et les lectures (Vakiteny) en **malgache (`mg`)**, **français (`fr`)** et **anglais (`en`)**.
 
-Un **playground interactif** est accessible sur [`/docs`](https://<VOTRE_DOMAINE_API>/docs) pour tester les options et copier le code d'intégration.
+Un **playground interactif** est accessible sur [`/docs`](https://bible.reply-mofonaina.workers.dev/docs) pour tester les options et copier le code d'intégration.
 
 ### Routes disponibles
 
@@ -149,7 +149,7 @@ Un **playground interactif** est accessible sur [`/docs`](https://<VOTRE_DOMAINE
 
 ```html
 <iframe
-  src="https://<VOTRE_DOMAINE_API>/embed/mofonaina?lang=fr&amp;bg=nature&amp;theme=sombre"
+  src="[https://bible.reply-mofonaina.workers.dev/embed/mofonaina?lang=fr&amp;bg=nature&amp;theme=sombre](https://bible.reply-mofonaina.workers.dev/embed/mofonaina?lang=fr&amp;bg=nature&amp;theme=sombre)"
   width="420"
   height="200"
   style="border: none; border-radius: 12px;"
